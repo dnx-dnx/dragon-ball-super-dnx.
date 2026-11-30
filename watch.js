@@ -7,6 +7,9 @@
   const frame = document.getElementById('mega-player');
   const placeholder = document.getElementById('player-placeholder');
   const note = document.getElementById('player-note');
+  const navigation = document.getElementById('episode-navigation');
+  const previousButton = document.getElementById('previous-episode');
+  const nextButton = document.getElementById('next-episode');
 
   function showError(message, detail = '') {
     title.textContent = message;
@@ -25,7 +28,9 @@
     })
     .then(data => {
       const episodes = Array.isArray(data.capitulos) ? data.capitulos : [];
-      const ep = episodes.find(item => String(item.id) === String(id));
+      const orderedEpisodes = [...episodes].sort((a, b) => Number(a.numero) - Number(b.numero));
+      const currentIndex = orderedEpisodes.findIndex(item => String(item.id) === String(id));
+      const ep = currentIndex >= 0 ? orderedEpisodes[currentIndex] : null;
 
       if (!ep) {
         showError('Capítulo no encontrado');
@@ -34,6 +39,33 @@
       }
 
       title.textContent = ep.titulo;
+      navigation.hidden = false;
+      if (currentIndex > 0) {
+        const previous = orderedEpisodes[currentIndex - 1];
+        previousButton.href = 'ver.html?id=' + encodeURIComponent(previous.id);
+        previousButton.textContent = '← Anterior';
+        previousButton.setAttribute('aria-label', 'Capítulo anterior: ' + previous.numero);
+        previousButton.classList.remove('is-disabled');
+        previousButton.removeAttribute('aria-disabled');
+      } else {
+        previousButton.href = '#';
+        previousButton.textContent = '← Anterior';
+        previousButton.classList.add('is-disabled');
+        previousButton.setAttribute('aria-disabled', 'true');
+      }
+      if (currentIndex < orderedEpisodes.length - 1) {
+        const next = orderedEpisodes[currentIndex + 1];
+        nextButton.href = 'ver.html?id=' + encodeURIComponent(next.id);
+        nextButton.textContent = 'Siguiente →';
+        nextButton.setAttribute('aria-label', 'Capítulo siguiente: ' + next.numero);
+        nextButton.classList.remove('is-disabled');
+        nextButton.removeAttribute('aria-disabled');
+      } else {
+        nextButton.href = '#';
+        nextButton.textContent = 'Siguiente →';
+        nextButton.classList.add('is-disabled');
+        nextButton.setAttribute('aria-disabled', 'true');
+      }
       number.textContent = 'CAPÍTULO ' + String(ep.numero).padStart(3, '0');
       document.title = number.textContent + ' | ' + ep.titulo + ' | Dragon Ball Super Latino by DNX';
 

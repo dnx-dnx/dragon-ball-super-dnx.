@@ -140,3 +140,15 @@ CORRECCIÓN DE MINIATURAS — CAPÍTULOS 050–060
 CORRECCIÓN DE ENLACE — CAPÍTULO 054
 - Se actualizó el enlace de reproducción de PorygonSubs a https://fpgvjbo5k8c8rd.org/d/fwbcrv8edfoj (ruta /d/).
 - Se conserva la miniatura individual del capítulo 054.
+
+
+MEJORAS DEL REPRODUCTOR (NAVEGACIÓN)
+- Debajo del reproductor aparecen los botones Anterior y Siguiente.
+- Los botones abren el episodio previo o posterior según el número del capítulo.
+- En el primer capítulo, Anterior queda desactivado; en el último, Siguiente queda desactivado.
+- El enlace inferior ahora dice “Todos los capítulos” y abre capitulos.html.
+
+DESCARGA DE VIDEOS
+- No se ofrece un botón universal para extraer y descargar el video desde cualquier reproductor externo.
+- MEGA, Google Drive y PorygonSubs controlan sus propios reproductores y permisos; una página externa no puede leer de forma general el contenido interno de un iframe de otro dominio ni convertirlo siempre en un archivo descargable.
+- Solo se podrá ofrecer descarga directa cuando el proveedor entregue un enlace de descarga autorizado y accesible para ese archivo.

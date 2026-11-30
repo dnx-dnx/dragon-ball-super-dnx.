@@ -15,3 +15,12 @@
 .episode-card .episode-arrow{position:absolute;right:20px;bottom:18px}
 @media(max-width:900px){.episode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.episode-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.episode-card{padding:7px;gap:7px}.episode-card .episode-details strong{font-size:13px}.episode-card .episode-number{font-size:12px}.episode-card .episode-arrow{right:14px;bottom:14px;font-size:18px}}
+
+/* Navegación entre episodios en el reproductor */
+.episode-navigation{display:flex;justify-content:space-between;align-items:center;gap:12px;width:min(560px,calc(100% - 32px));margin:22px auto 4px}
+.episode-navigation[hidden]{display:none}
+.episode-nav-btn{display:inline-flex;justify-content:center;align-items:center;min-width:132px;padding:13px 20px;border:1px solid #238acb;border-radius:6px;background:linear-gradient(110deg,#102943,#0b1b30);color:#55e6ff;text-decoration:none;font:700 15px Rajdhani,sans-serif;transition:background .18s,border-color .18s,transform .18s}
+.episode-nav-btn:hover{background:linear-gradient(110deg,#12436b,#102943);border-color:#55e6ff;transform:translateY(-1px)}
+.episode-nav-btn.is-disabled{opacity:.35;pointer-events:none;border-color:#35465a;color:#8292a8}
+.back-link{display:block;width:max-content;margin:17px auto 0;text-align:center;font-size:17px}
+@media(max-width:520px){.episode-navigation{width:calc(100% - 32px);gap:10px}.episode-nav-btn{min-width:0;flex:1;padding:12px 10px;font-size:14px}.back-link{margin:16px auto 0}}
