@@ -1,0 +1,426 @@
+{
+  "version": 2,
+  "instrucciones": "Catálogo de capítulos 001–058. Los títulos se basan en la lista de Dragon Ball Super y se presentan en español. MEGA usa /embed/, Google Drive usa /preview/ y PorygonSubs usa su URL de inserción autorizada.",
+  "capitulos": [
+    {
+      "id": "001",
+      "numero": 1,
+      "titulo": "El Premio Mundial de la Paz. ¿Quién se quedará con los 100 millones de Zenis?",
+      "embedUrl": "https://mega.nz/embed/fiZDUazY#pss4X9wuUDL2mG5gv75OQq2IXO2jNOupjHycC39x_c8",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/mQwqbaoxaEJdi5xNMnWpt02Y6Bd.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "002",
+      "numero": 2,
+      "titulo": "¡Vacaciones en un resort! ¿Vegeta irá a un viaje familiar?",
+      "embedUrl": "https://mega.nz/embed/yuAxhQwb#RRW3vPhKcnlpGW3AzOHFjGGNizRQxQ5GOm4RfWAPO3A",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/6D19DLwM0PG1ECTnWvItyYu1DVV.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "003",
+      "numero": 3,
+      "titulo": "¿En dónde está la otra mitad del sueño? ¡Buscando al Super Saiyajin fase Dios!",
+      "embedUrl": "https://mega.nz/embed/OzQDSSxR#J4CX-gSFe-LoiCnvS-UM0r9PclpqgYd5cRVmThwW29U",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/i2XklGnEBERZ3JPV3219vCPhjRT.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "004",
+      "numero": 4,
+      "titulo": "¡Vamos por las Esferas del Dragón! ¡La pandilla de Pilaf hace de las suyas!",
+      "embedUrl": "https://mega.nz/embed/f7QXHCbR#4sMb8hImjJcAD-bcqUQ2j5HqGhZsuyD6A1C0M5SFnvk",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/4wdZEIzYmQKMkN9zjU3VLPMaBmY.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "005",
+      "numero": 5,
+      "titulo": "¡La pelea decisiva en el planeta Kaio-sama! ¡Gokú contra el dios de la destrucción, Bills!",
+      "embedUrl": "https://mega.nz/embed/K7BlUYaT#JZnzn2m3sGQpz44y6d3xNobInscEv5MwckK8PHStyQQ",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/x7zkqoFkEs4llfNW6iturv2b7kv.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "006",
+      "numero": 6,
+      "titulo": "¡No hagas enojar al Dios de la Destrucción! ¡Una emocionante fiesta de cumpleaños!",
+      "embedUrl": "https://mega.nz/embed/zrRnAKJI#MF-MAlTsMxmIJc6BPrBf4FDj9MY7UdKwUfWIzYQe60M",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/nVyscQsYV5mfTfiFhzkZeT5ewmz.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "007",
+      "numero": 7,
+      "titulo": "¡Nadie toca a mi Bulma!",
+      "embedUrl": "https://mega.nz/embed/DnJTxYJa#kz6GPLc-4_h2YTK01mHAUovixcJTDCOziUSWsZDbRkU",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/6BFIhumOY0SGhyHLFOiiowSKrAZ.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "008",
+      "numero": 8,
+      "titulo": "¡Gokú regresa! ¿La última oportunidad otorgada por el Señor Bills?",
+      "embedUrl": "https://mega.nz/embed/WvJBSAoS#CubkKPITwJIEAYDwTbSzLpbwMIoXfnMYX3FaGIHhDAg",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/yjNrQ5SuNrrlIBQZ1ZG0qsOrFX5.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "009",
+      "numero": 9,
+      "titulo": "¡Lamento la espera, señor Bills! ¡El Super Saiyajin fase Dios ha aparecido!",
+      "embedUrl": "https://mega.nz/embed/fvAjQAgJ#dkAzi2OLQld1iVnacwiNnZ1CBVD9mMLtNP0UuMds30o",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/dtPbhwpbZcjLOahkKj2QXkeaUyd.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "010",
+      "numero": 10,
+      "titulo": "¡Muéstralo, Gokú! ¡El poder del Super Saiyajin Dios!",
+      "embedUrl": "https://mega.nz/embed/fzAhwKoI#JbqFvr2a_Sdoh8OpfiqowtzgWBeMi9IEbsRkahXMO5M",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/cyAEMV5X4N6cp5PTlqvAI8CBBrW.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "011",
+      "numero": 11,
+      "titulo": "Continue, señor Bills",
+      "embedUrl": "https://mega.nz/embed/7qYBVCzZ#Z7AL8VhSj8HkekdSe6JiXxc0JRom_2onWgZ6QF2X-yI",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/icjxZcyrPmDBcdO7jZWzLluxvzE.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "012",
+      "numero": 12,
+      "titulo": "El universo se hará añicos",
+      "embedUrl": "https://mega.nz/embed/miI3FKab#WGviH478NUq8R2vCmzpF1DH0nLt1dyD122Dz6Os9SVQ",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/9lpPjLqQFIzPyH0s1YFFOdCCRhZ.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "013",
+      "numero": 13,
+      "titulo": "Goku supera al Saiyan god",
+      "embedUrl": "https://mega.nz/embed/f44H0S5Y#5A6Bhrfr_UIXbV6WKUf0C-CpLUDzOrXJbgz-AtLFzCw",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/elOCxfoseAS2oK5WUo7JWBBn5dy.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "014",
+      "numero": 14,
+      "titulo": "Este es todo el poder que tengo, un acuerdo entre dioses",
+      "embedUrl": "https://mega.nz/embed/K9BRXbRT#RgpP5BJi9eOc7o3ukujHH1fd6g9Zjf-gnWP-tgkBbyI",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/hKZdJJqgW7Ori1JxllbbiWn06Iz.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "015",
+      "numero": 15,
+      "titulo": "Valiente señor Satán, obra un milagro! ¡Un desafío del espacio exterior!",
+      "embedUrl": "https://mega.nz/embed/DmYRkKBQ#OovmCO8bhgLyUgeY6B_SRzR5BkquejTk2bsWibzAfH8",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/aKvmBzCMpwei00NpsgzznpC12H5.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "016",
+      "numero": 16,
+      "titulo": "¿Vegeta se convierte en estudiante?! ¡Conquista a Whis!",
+      "embedUrl": "https://mega.nz/embed/AiIG1C7T#oTxHCxsujaXv2y_TkAllk6hCxWB9sbVPQFwrXsXA6AQ",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/tyI3h1rpfWMuouAkTeSTTXDEfzj.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "017",
+      "numero": 17,
+      "titulo": "¡Pan ha nacido! ¿Y Goku se embarca en un viaje de entrenamiento?",
+      "embedUrl": "https://mega.nz/embed/7qABQSKT#HVe2VypTJan84wyDGKDo1ALXvCulRoszu4xZ611Ltag",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/cNKxcaYc3u0JSeAxBLL7yfe9yHC.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "018",
+      "numero": 18,
+      "titulo": "¡Yo también estoy aquí! Comienza el entrenamiento en el mundo de Beerus",
+      "embedUrl": "https://mega.nz/embed/97QWGAAZ#DrXCLg3LtBNWxmLDMbC9jKdNUuTLvyH9Dcmxl-0kiS4",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/luevT7XUlVy77XZtEvkNqTizO7h.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "019",
+      "numero": 19,
+      "titulo": "¡Desesperación renovada! ¡El regreso del malvado emperador, Freezer!",
+      "embedUrl": "https://drive.google.com/file/d/1QGqUqSTjhWbUVXqqXPraTgenVIoELJvn/preview",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/9PsRRv0o9GvG5iVal6nCEPliLKU.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "020",
+      "numero": 20,
+      "titulo": "Una advertencia de Jaco! Freezer y 1000 soldados se acercan.",
+      "embedUrl": "https://mega.nz/embed/t6QwEK6b#Ndh_3JrwZZnDJYBk8x3HtmdHyfGJSghmCo6r6e0uDQc",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/hXYN9PF8kH52GLmYiXTOeO0lPmT.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "021",
+      "numero": 21,
+      "titulo": "El comienzo de la venganza! ¡La malicia de las fuerzas de Freezer ataca a Gohan!",
+      "embedUrl": "https://mega.nz/embed/JmJWQYTR#45Mu6OeHy30q0CRd0NrqKBjs8lYGZM3BrsACblL4izU",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/wmZnPHze73TQmjccVXwkrf56B3B.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "022",
+      "numero": 22,
+      "titulo": "Cambio! ¡Un regreso inesperado! ¡Su nombre es Ginyu",
+      "embedUrl": "https://drive.google.com/file/d/1IZsWnlrYbY6EiU8KiLIQuCJum5vz70hC/preview",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/HVxCcF8R1foZpCBX0NZp8Lit7.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "023",
+      "numero": 23,
+      "titulo": "Tierra! ¡Gohan! ¡Ambos contra las cuerdas! ¡Date prisa y ven aquí, Goku!",
+      "embedUrl": "https://drive.google.com/file/d/1H5KMuILCzvZIlhK4Dq6awjRK-NKss7yE/preview",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/kBfBPoeyI1TtS6DdmhdBkiMTCU5.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "024",
+      "numero": 24,
+      "titulo": "Choque! Freezer contra Goku. ¡Este es el resultado de mi entrenamiento!",
+      "embedUrl": "https://mega.nz/embed/uzQlGI7Q#l2PEWQJ9sr6u9z0p4qtWHwmIqPfCcXlXcO2fG-3M-i4",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/jXHEpanuPhhbROwpDBJ1XTggLGi.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "025",
+      "numero": 25,
+      "titulo": "Una batalla a toda máquina! El vengativo Golden Frieza",
+      "embedUrl": "https://drive.google.com/file/d/1R-ZwZMrcbE530TCsNHgELVNIEYa5_o53/preview",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/fsQQCwnR9uvrvX7btNfgkD49UeZ.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "026",
+      "numero": 26,
+      "titulo": "Una oportunidad surge en el momento justo! ¡Lanza una contraofensiva, Goku!",
+      "embedUrl": "https://mega.nz/embed/A6Y20YhB#KJaGMAj24FxDN459ttV78Ibv_6n4SdtDoNEYezuXZrk",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/tagNMQQ8OcxthDA19Y7TsxARVrx.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "027",
+      "numero": 27,
+      "titulo": "La Tierra explota?! ¡Un Kamehameha decisivo",
+      "embedUrl": "https://mega.nz/embed/r6Bz1QwT#7F71u4fVwtppcNnKXNgfBr-VcQhXLq_ryP2DqZwfMeg",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/oDP92xVoaiUJwP2KSzZgcrT6mAD.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "028",
+      "numero": 28,
+      "titulo": "El destructor del sexto universo! ¡Su nombre es Champa",
+      "embedUrl": "https://drive.google.com/file/d/1NFTd50PDO3apsoNeK_ODQ-XrrRoWq6BS/preview",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/zMGzZJUnDK2ePJxKzSc7e1D2Qbg.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "029",
+      "numero": 29,
+      "titulo": "Combates en marcha! El capitán es alguien más fuerte que Goku",
+      "embedUrl": "https://mega.nz/embed/ZuYyySCR#XiEPbtw30OWiW8nTaubmltDKddXm4g38OlMDTX3R08w",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/jhuz1PyGYM8BVwbOoUT8sG6NSfF.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "030",
+      "numero": 30,
+      "titulo": "Un ensayo general para la competición! ¿Quiénes son los dos últimos miembros",
+      "embedUrl": "https://mega.nz/embed/nzZjDY6J#51Sbt_ViBAit4GfOZhnXaTt6vgzhSc_EtB5jYpk2bKk",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/53lkGLr33Qr4P3pOQc6bVg7rr1j.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "031",
+      "numero": 31,
+      "titulo": "Voy a ver al Maestro Zuno! ¡Averigua dónde están las Super Esferas del Dragón!",
+      "embedUrl": "https://drive.google.com/file/d/1FF7S_9Q-iG52AHo1JV3y5Pdvp3aVJfiO/preview",
+      "thumbnail": "https://image.tmdb.org/t/p/original/uhDmyKSrRkL9H73EACoDmHP02DH.jpg"
+    },
+    {
+      "id": "032",
+      "numero": 32,
+      "titulo": "Comienzan los partidos! ¡Todos nos vamos al \"Planeta sin nombre\"",
+      "embedUrl": "https://drive.google.com/file/d/1XW99PPTb60iLfM9HXvglN6NmAZsFu-F4/preview",
+      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/lSPgr3pQZNGgSo8MhLep3Mz03vA.jpg?d=640x360&q=80"
+    },
+    {
+      "id": "033",
+      "numero": 33,
+      "titulo": "Sorpresa, sexto universo! ¡Este es Goku Super Saiyajin!",
+      "embedUrl": "https://mega.nz/embed/Y2Aywa5L#QC6xmA_k2_nwTNlfHOCiYd2de0DXGfhkUofoeXlpkQ8",
+      "thumbnail": "https://image-cf.kddi-video.com/b82/b82171d79168e5ec0dab5a12874b0c16/fit-background-transparent/1776751602/1080x608.png"
+    },
+    {
+      "id": "034",
+      "numero": 34,
+      "titulo": "Piccolo contra Frost! ¡Apuesta todo con el cañón de rayos especiales",
+      "embedUrl": "https://mega.nz/embed/KmYzwaqR#k1H_BKbD6hMwhGfInGkk5kE0WH-HLEJTfaGGeWoQTM8",
+      "thumbnail": "https://image-cf.kddi-video.com/a4d/a4d058a72fc2cdf894ae0c97b830e7f8/fit-background-transparent/1776751602/1080x608.png"
+    },
+    {
+      "id": "035",
+      "numero": 35,
+      "titulo": "Convierte tu ira en fuerza! La batalla a toda máquina de Vegeta",
+      "embedUrl": "https://mega.nz/embed/vrQHmYKJ#aDe2jVuCagXSY27S_OWjcvW4Vmj8e5R5iWOOipfHpc4",
+      "thumbnail": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hirohobby/20160323/20160323175458.jpg"
+    },
+    {
+      "id": "036",
+      "numero": 36,
+      "titulo": "Una batalla inesperadamente cuesta arriba! ¡La gran explosión de furia de Vegeta",
+      "embedUrl": "https://mega.nz/embed/u3IVkaaQ#1-dFLvlcS8lXkX9T3W-VlbmwOEREssblWAOaCmS3EtE",
+      "thumbnail": "https://static.eldiario.es/clip/d2a9c9dd-540d-4da3-95ab-53db8232b849_16-9-aspect-ratio_default_0.jpg"
+    },
+    {
+      "id": "037",
+      "numero": 37,
+      "titulo": "No olvides tu orgullo saiyajin! Vegeta contra el saiyajin del sexto universo",
+      "embedUrl": "https://drive.google.com/file/d/1FYPfLyKjts-XKCHA8AexdMzvyffaK_AA/preview",
+      "thumbnail": "https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p37/thumb001.png?height=720&quality=75&version=1683628889&width=1280"
+    },
+    {
+      "id": "038",
+      "numero": 38,
+      "titulo": "El guerrero más poderoso del 6º Universo! ¡Enfréntate al asesino!",
+      "embedUrl": "https://mega.nz/embed/JiYWja5Q#e3riAhjX0wyMOO0LQHs8JoE8dHk-2yUrVJjul8umgmg",
+      "thumbnail": "https://image-cf.kddi-video.com/d03/d035176a610520176dcd994f0bad6ebc/fit-background-transparent/1776751603/750x422.png"
+    },
+    {
+      "id": "039",
+      "numero": 39,
+      "titulo": "Un Counter-Strike con salto temporal mejorado? ¡Aquí llega el nuevo movimiento de Goku!",
+      "embedUrl": "https://drive.google.com/file/d/1ENPATYPFrFQr8gvZv7JBqUMhQLrXjBs-/preview",
+      "thumbnail": "https://cdn.iview.abc.net.au/thumbs/1920/zw/ZW1734A039S00_5c11cafc172ce.jpg"
+    },
+    {
+      "id": "040",
+      "numero": 40,
+      "titulo": "Por fin se ha tomado una decisión! ¿Ganará Beerus? ¿O será Champa",
+      "embedUrl": "https://drive.google.com/file/d/16-axFneFlb4BGEGxiLWeJM-PipK6BVAF/preview",
+      "thumbnail": "https://image.animationdigitalnetwork.com/license/dbsuper/tv/web/eps40_1920x1080.jpg"
+    },
+    {
+      "id": "041",
+      "numero": 41,
+      "titulo": "¡Sal, Dragón Divino! ¡Y concede mi deseo, chon magge!",
+      "embedUrl": "https://drive.google.com/file/d/1DdjlxRe_fK8yo1ta1CtK4eNXDlMrhggu/preview",
+      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2023/04/25/6902941626555.png"
+    },
+    {
+      "id": "042",
+      "numero": 42,
+      "titulo": "Una fiesta de victoria caótica! ¿¡El enfrentamiento final?! ¡Monaka contra Goku!",
+      "embedUrl": "https://drive.google.com/file/d/15IzqHQdsRQLS-1-NGSdym8wasacLvb6M/preview",
+      "thumbnail": "https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p42/thumb001.png?background=000000&fit=fill&height=432&quality=75&version=1683628889&width=768"
+    },
+    {
+      "id": "043",
+      "numero": 43,
+      "titulo": "La energía de Goku está fuera de control?! La lucha por cuidar de Pan",
+      "embedUrl": "https://mega.nz/embed/KKIG1bBQ#8G8iYF74I90ky4hzb6cz4Ode4QNkYLY7Fs1GN80BRu4",
+      "thumbnail": "https://image-cf.kddi-video.com/3b0/3b0743ccb910992785e9c8e7990c8fb6/fit-background-transparent/1776751602/1080x608.png"
+    },
+    {
+      "id": "044",
+      "numero": 44,
+      "titulo": "El sello del planeta Pot-au-feu: secretos del agua sobrehumana desatada!",
+      "embedUrl": "https://drive.google.com/file/d/1NtjyzBSPnUU19Ysij-9vHudz5R7WPtRV/preview",
+      "thumbnail": "https://m.media-amazon.com/images/M/MV5BMDY2ZTc0MDItNmIyNi00NmRlLWJiMGYtZTIzYmUxZDM3N2UzXkEyXkFqcGc%40._V1_.jpg"
+    },
+    {
+      "id": "045",
+      "numero": 45,
+      "titulo": "Vegeta desaparece?! ¡La amenaza del Vegeta duplicado!",
+      "embedUrl": "https://mega.nz/embed/KSo0FIpJ#MbC0zPbqnA9wntdoSc220dn7g2AajIyT94csO7m1QSo",
+      "thumbnail": "https://s2.dmcdn.net/v/FuFjL1NLBWjh76YBZ/x1080"
+    },
+    {
+      "id": "046",
+      "numero": 46,
+      "titulo": "Goku contra el Vegeta duplicado! ¿Quién ganará",
+      "embedUrl": "https://mega.nz/embed/fLoGhZCS#OfCd-AoggPMGqPu6hekuXOg2cmuSQ0NLTdZ3pcy4xWk",
+      "thumbnail": "https://image-cf.kddi-video.com/309/30948abb54d8b364715a5ecdee7a83a3/fit-background-transparent/1776751600/1080x608.png"
+    },
+    {
+      "id": "047",
+      "numero": 47,
+      "titulo": "SOS del futuro: ¡Aparece un nuevo y oscuro enemigo!",
+      "embedUrl": "https://drive.google.com/file/d/1u6RNCApK33z4vxbG_aWSLv4BLqQi0T5n/preview",
+      "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/5Mu9Eq5j6wTxxi9EqfeENA/1200x675.jpg"
+    },
+    {
+      "id": "048",
+      "numero": 48,
+      "titulo": "¡Esperanza! Despierta en el presente, Trunks",
+      "embedUrl": "https://drive.google.com/file/d/15icLGECoIO2w5sIpBp02-kHFHKxQOlmU/preview",
+      "thumbnail": "https://static.eldiario.es/clip/466bc661-af20-4a91-a8ff-eddbec008d60_16-9-aspect-ratio_default_0.png"
+    },
+    {
+      "id": "049",
+      "numero": 49,
+      "titulo": "Un mensaje del futuro: ¡La incursión de Goku Black!",
+      "embedUrl": "https://mega.nz/embed/hWcSWQZb#VuQK1_4lpC41WN5T6Viux0_Z0dBw8bE8K0_Qzg702Ww",
+      "thumbnail": "https://image.animationdigitalnetwork.com/license/dbsuper/tv/web/eps49_1920x1080.jpg"
+    },
+    {
+      "id": "050",
+      "numero": 50,
+      "titulo": "¡Goku contra Black! El camino hacia el futuro sellado.",
+      "embedUrl": "https://mega.nz/embed/KTxSmBAQ#9i66c0JSq0RnxB0O_wND4Fv6tt8fOUoYNe0aUJJ8jkA",
+      "thumbnail": "https://image.tmdb.org/t/p/w780/5yBxCJMQskXOIvECBFW9johGKJM.jpg"
+    },
+    {
+      "id": "051",
+      "numero": 51,
+      "titulo": "Sentimientos que trascienden el tiempo: Trunks y Mai",
+      "embedUrl": "https://mega.nz/embed/TWwi0ZxD#43g09HpEdJMWIpaqpjaEc13FSxkj5tSheSKg-1FAFFk",
+      "thumbnail": "https://image.tmdb.org/t/p/w780/d8tjM97xJV3nqOBwIygrCz0kNaO.jpg"
+    },
+    {
+      "id": "052",
+      "numero": 52,
+      "titulo": "¡La reunión entre el maestro y su discípulo! ¡Gohan y Trunks del futuro!",
+      "embedUrl": "https://mega.nz/embed/JqIgxIwA#Bsw4ITBMGMe-Gu6fSDPWQeNWkgB1-TXmwvlnHKkdS6Y",
+      "thumbnail": "https://m.media-amazon.com/images/M/MV5BMjdkNDIxNWUtNDQ1Mi00YzEyLWI2NTMtYzMzNDAyOTkwMTBhXkEyXkFqcGc%40._V1_.jpg"
+    },
+    {
+      "id": "053",
+      "numero": 53,
+      "titulo": "¡La identidad de Black ha sido descubierta! ¡Vayamos al mundo de los Supremos Kaio-sama del Universo 10!",
+      "embedUrl": "https://mega.nz/embed/1rAk1arT#9Wrx0U4SeNvLD0HDpLoE-K5G0tHuGcggdSHKl_u461Q",
+      "thumbnail": "https://image.tmdb.org/t/p/w780/xog2DlytdzalayGtk3geQrkCFiv.jpg"
+    },
+    {
+      "id": "054",
+      "numero": 54,
+      "titulo": "¡Aquel que hereda el linaje saiyajin! ¡La decisión de Trunks!",
+      "embedUrl": "https://fpgvjbo5k8c8rd.org/d/fwbcrv8edfoj",
+      "thumbnail": "https://image.tmdb.org/t/p/w780/rKE0hHTQlyf08jkYBPLIpEkAyPG.jpg"
+    },
+    {
+      "id": "055",
+      "numero": 55,
+      "titulo": "Quiero ver a Son Goku, ¿sí? ¡La orden de Zen Oo Sama!",
+      "embedUrl": "https://fpgvjbo5k8c8rd.org/d/6cy0jp4vut2c",
+      "thumbnail": "https://i0.wp.com/recantododragao.com.br/wp-content/uploads/2016/08/Goku-Zeno-Sama-Bot%C3%A3o.jpg?resize=700%2C394"
+    },
+    {
+      "id": "056",
+      "numero": 56,
+      "titulo": "La revancha contra Black Goku. ¡Aparece el Super Saiyan Rosé!",
+      "embedUrl": "https://fpgvjbo5k8c8rd.org/d/zfubs3eirzt0",
+      "thumbnail": "https://image.tmdb.org/t/p/w780/vPLvF8qzIbynsmQsHtpH0dcSqIc.jpg"
+    },
+    {
+      "id": "057",
+      "numero": 57,
+      "titulo": "¡El dios con un cuerpo inmortal! ¡Zamas desciende!",
+      "embedUrl": "https://mega.nz/embed/RnZG1SgZ#uZvHncGEfRA3ZMpIAnqiAQxGgPQg2vry7T_poTlP1KI",
+      "thumbnail": "https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p57/thumb001.png?height=720&quality=75&version=1683628889&width=1280"
+    },
+    {
+      "id": "058",
+      "numero": 58,
+      "titulo": "¡Zamasu y Black: el misterio entre ambos se profundiza!",
+      "embedUrl": "https://mega.nz/embed/nXpgUChY#3EgQmkl_0eEyavItN6a02CL_77B4Vl1ZueMTLinGP80",
+      "thumbnail": "https://image.tmdb.org/t/p/w780/uxevsbzxlNHqSphAUpMzVd4AlEu.jpg"
+    },
+    {
+      "id": "059",
+      "numero": 59,
+      "titulo": "¡Protege al Kaio-shin Gowasu! ¡Destruye a Zamasu!",
+      "embedUrl": "https://drive.google.com/file/d/1J2zHzBSaDl_hdgBUm5oq_LmwNtDlusdg/preview",
+      "thumbnail": "https://image.tmdb.org/t/p/w780/9mkQzc6PwpSX04hQpHdMpeenNN3.jpg"
+    },
+    {
+      "id": "060",
+      "numero": 60,
+      "titulo": "¡De vuelta al futuro! ¡Se revela la verdadera identidad de Goku Black!",
+      "embedUrl": "https://mega.nz/embed/w3YG3QKZ#WNoMYbGitwzGWTKiI-_nAZuJ6Rjc_D5w3UAvjUpkRy4",
+      "thumbnail": "https://image.tmdb.org/t/p/w780/yx236XV4QLOY16egR8Z15wDEi8n.jpg"
+    }
+  ]
+}
