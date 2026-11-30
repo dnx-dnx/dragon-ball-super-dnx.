@@ -11,7 +11,7 @@ capitulos.json
 README.txt
 
 ACTUALIZACIONES
-- Catálogo integrado con los capítulos 001–050.
+- Catálogo integrado con los capítulos 001–057.
 - Buscador numérico exacto y búsqueda por título sin distinguir tildes ni mayúsculas.
 - Reproductor compatible con enlaces de inserción MEGA (/embed/).
 - Reproductor compatible con Google Drive (/file/d/ID/preview).
@@ -90,3 +90,54 @@ Título: SOS del futuro: ¡Aparece un nuevo y oscuro enemigo!
 Proveedor: Google Drive (/preview/).
 Miniatura: imagen 16:9 de Trunks del futuro correspondiente al episodio 047.
 Enlace: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=047
+
+
+ACTUALIZACIÓN 052
+Capítulo 052: ¡La reunión entre el maestro y su discípulo! ¡Gohan y Trunks del futuro!
+Proveedor: MEGA. Enlace convertido a formato /embed/. Título en español basado en la denominación hispanoamericana de Dragon Ball Wiki/Fandom.
+
+
+ACTUALIZACIÓN 052
+Capítulo 052: ¡La reunión entre el maestro y su discípulo! ¡Gohan y Trunks del futuro!
+Proveedor: MEGA. Enlace convertido a formato /embed/. Título en español basado en la denominación hispanoamericana de Dragon Ball Wiki/Fandom.
+
+- Se agregó el capítulo 053: ¡Aquel que hereda el linaje Saiyajin! ¡La decisión de Trunks! (MEGA /embed/).
+
+
+ACTUALIZACIÓN 055
+- Se incorporaron los capítulos 051 y 055 y se actualizaron los enlaces confirmados de los capítulos 050–051.
+- Se corrigió el título del capítulo 053 según la lista de episodios de Fandom.
+- watch.js admite PorygonSubs en rutas /16t/ y /d/, además de MEGA y Google Drive.
+- Capítulo 055: Quiero ver a Son Goku, ¿sí? ¡La orden de Zen Oo Sama!
+- Enlace: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=055
+
+
+ACTUALIZACIÓN 056
+- Se agregó el capítulo 056: La revancha contra Black Goku. ¡Aparece el Super Saiyan Rosé!
+- Proveedor: PorygonSubs (/d/).
+- Enlace directo: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=056
+
+
+ACTUALIZACIÓN 057
+- Agregado el capítulo 057 con enlace de inserción MEGA (/embed/).
+- Se conserva la compatibilidad con MEGA, Google Drive y PorygonSubs.
+
+
+ACTUALIZACIÓN 059
+- Agregado el capítulo 059: ¡Protege al Kaio-shin Gowasu! ¡Destruye a Zamasu!
+- Proveedor: Google Drive (/file/d/ID/preview).
+- Enlace directo: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=059
+
+
+PROCEDIMIENTO OBLIGATORIO PARA ASIGNAR TÍTULOS EN ESPAÑOL
+Cada vez que se reciba un enlace nuevo de un capítulo, no inventar ni deducir el título a partir del proveedor o del nombre del archivo.
+1. Usar el número de capítulo indicado por el usuario para localizar el episodio correspondiente en esta fuente de referencia:
+   https://dragonball.fandom.com/wiki/List_of_Dragon_Ball_Super_episodes
+2. Consultar la ficha/lista del episodio y obtener el título que corresponde exactamente a ese número.
+3. Escribir el título en español. Si la fuente muestra el título en inglés, traducirlo fielmente al español, conservando el sentido y los nombres propios; si existe una denominación oficial en español verificable, preferir esa forma.
+4. Comprobar que el número del episodio coincide antes de modificar capitulos.json. No reutilizar el título de un capítulo vecino.
+5. Si la fuente no está disponible, el número no coincide o el título no puede confirmarse, detener la asignación y pedir aclaración; no publicar un título supuesto.
+6. Después de confirmar el título, convertir el enlace según su proveedor (MEGA /embed/, Google Drive /preview/ o PorygonSubs con la ruta de inserción compatible), añadir el registro consecutivo y verificar que su URL sea única frente a los demás capítulos.
+7. Mantener intactos los registros anteriores salvo que el usuario solicite expresamente corregirlos.
+
+Esta consulta de la fuente de episodios es parte obligatoria de cada actualización, aunque el usuario envíe únicamente el número de capítulo y el enlace de reproducción.

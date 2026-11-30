@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "instrucciones": "Catálogo de capítulos 001–050. Miniatura 039 reemplazada por imagen directa de ABC iview (episodio 39); capítulo 050 agregado. MEGA usa /embed/ y Google Drive usa /preview/.",
+  "instrucciones": "Catálogo de capítulos 001–058. Los títulos se basan en la lista de Dragon Ball Super y se presentan en español. MEGA usa /embed/, Google Drive usa /preview/ y PorygonSubs usa su URL de inserción autorizada.",
   "capitulos": [
     {
       "id": "001",
@@ -348,9 +348,74 @@
     {
       "id": "050",
       "numero": 50,
-      "titulo": "Goku contra Black! ¡Un camino cerrado hacia el futuro",
+      "titulo": "¡Goku contra Black! El camino hacia el futuro sellado.",
       "embedUrl": "https://mega.nz/embed/KTxSmBAQ#9i66c0JSq0RnxB0O_wND4Fv6tt8fOUoYNe0aUJJ8jkA",
-      "thumbnail": "https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p50/thumb001.png?height=720&quality=75&version=1683628889&width=1280"
+      "thumbnail": "https://m.media-amazon.com/images/M/MV5BY2U4OGNjMWEtZTM1ZC00MWViLTg4MzItZTZhODMwODU3MDc4XkEyXkFqcGc%40._V1_.jpg"
+    },
+    {
+      "id": "051",
+      "numero": 51,
+      "titulo": "Sentimientos que trascienden el tiempo: Trunks y Mai",
+      "embedUrl": "https://mega.nz/embed/TWwi0ZxD#43g09HpEdJMWIpaqpjaEc13FSxkj5tSheSKg-1FAFFk"
+    },
+    {
+      "id": "052",
+      "numero": 52,
+      "titulo": "¡La reunión entre el maestro y su discípulo! ¡Gohan y Trunks del futuro!",
+      "embedUrl": "https://mega.nz/embed/JqIgxIwA#Bsw4ITBMGMe-Gu6fSDPWQeNWkgB1-TXmwvlnHKkdS6Y",
+      "thumbnail": "https://m.media-amazon.com/images/M/MV5BMjdkNDIxNWUtNDQ1Mi00YzEyLWI2NTMtYzMzNDAyOTkwMTBhXkEyXkFqcGc%40._V1_.jpg"
+    },
+    {
+      "id": "053",
+      "numero": 53,
+      "titulo": "¡La identidad de Black ha sido descubierta! ¡Vayamos al mundo de los Supremos Kaio-sama del Universo 10!",
+      "embedUrl": "https://mega.nz/embed/1rAk1arT#9Wrx0U4SeNvLD0HDpLoE-K5G0tHuGcggdSHKl_u461Q",
+      "thumbnail": "https://libero.cronosmedia.glr.pe/original/2021/09/02/6130c571dca5231a094012aa.jpg"
+    },
+    {
+      "id": "054",
+      "numero": 54,
+      "titulo": "¡Aquel que hereda el linaje saiyajin! ¡La decisión de Trunks!",
+      "embedUrl": "https://fpgvjbo5k8c8rd.org/16t/fwbcrv8edfoj",
+      "thumbnail": "https://libero.cronosmedia.glr.pe/original/2021/09/02/6130c571dca5231a094012aa.jpg"
+    },
+    {
+      "id": "055",
+      "numero": 55,
+      "titulo": "Quiero ver a Son Goku, ¿sí? ¡La orden de Zen Oo Sama!",
+      "embedUrl": "https://fpgvjbo5k8c8rd.org/d/6cy0jp4vut2c",
+      "thumbnail": "https://i0.wp.com/recantododragao.com.br/wp-content/uploads/2016/08/Goku-Zeno-Sama-Bot%C3%A3o.jpg?resize=700%2C394"
+    },
+    {
+      "id": "056",
+      "numero": 56,
+      "titulo": "La revancha contra Black Goku. ¡Aparece el Super Saiyan Rosé!",
+      "embedUrl": "https://fpgvjbo5k8c8rd.org/d/zfubs3eirzt0"
+    },
+    {
+      "id": "057",
+      "numero": 57,
+      "titulo": "¡El dios con un cuerpo inmortal! ¡Zamas desciende!",
+      "embedUrl": "https://mega.nz/embed/RnZG1SgZ#uZvHncGEfRA3ZMpIAnqiAQxGgPQg2vry7T_poTlP1KI",
+      "thumbnail": "https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p57/thumb001.png?height=720&quality=75&version=1683628889&width=1280"
+    },
+    {
+      "id": "058",
+      "numero": 58,
+      "titulo": "¡Zamasu y Black: el misterio entre ambos se profundiza!",
+      "embedUrl": "https://mega.nz/embed/nXpgUChY#3EgQmkl_0eEyavItN6a02CL_77B4Vl1ZueMTLinGP80"
+    },
+    {
+      "id": "059",
+      "numero": 59,
+      "titulo": "¡Protege al Kaio-shin Gowasu! ¡Destruye a Zamasu!",
+      "embedUrl": "https://drive.google.com/file/d/1J2zHzBSaDl_hdgBUm5oq_LmwNtDlusdg/preview"
+    },
+    {
+      "id": "060",
+      "numero": 60,
+      "titulo": "¡De vuelta al futuro! ¡Se revela la verdadera identidad de Goku Black!",
+      "embedUrl": "https://mega.nz/embed/w3YG3QKZ#WNoMYbGitwzGWTKiI-_nAZuJ6Rjc_D5w3UAvjUpkRy4"
     }
   ]
 }

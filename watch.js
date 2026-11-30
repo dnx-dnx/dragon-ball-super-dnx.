@@ -53,8 +53,11 @@
         } else if ((host === 'drive.google.com' || host === 'www.drive.google.com') &&
                    /^\/file\/d\/[A-Za-z0-9_-]+\/preview\/?$/.test(url.pathname)) {
           providerNote = 'Reproductor de Google Drive. El archivo debe tener permiso de acceso para quienes tengan el enlace.';
+        } else if (host === 'fpgvjbo5k8c8rd.org' &&
+                   /^\/(?:16t|d)\/[A-Za-z0-9_-]+\/?$/.test(url.pathname)) {
+          providerNote = 'Reproductor externo de PorygonSubs. La reproducción depende de que el servidor permita la inserción en otros sitios.';
         } else {
-          throw new Error('El enlace no corresponde a un formato de inserción admitido de MEGA o Google Drive.');
+          throw new Error('El enlace no corresponde a un formato de inserción admitido de MEGA, Google Drive o PorygonSubs.');
         }
 
         frame.src = url.href;
