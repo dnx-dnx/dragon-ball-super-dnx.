@@ -11,14 +11,14 @@ capitulos.json
 README.txt
 
 ACTUALIZACIONES
-- Catálogo integrado con los capítulos 001–041.
+- Catálogo integrado con los capítulos 001–050.
 - Buscador numérico exacto y búsqueda por título sin distinguir tildes ni mayúsculas.
 - Reproductor compatible con enlaces de inserción MEGA (/embed/).
 - Reproductor compatible con Google Drive (/file/d/ID/preview).
 - El capítulo 032 utiliza Google Drive y cuenta con miniatura 16:9 individual.
 - El capítulo 033 utiliza MEGA (/embed/) y cuenta con miniatura 16:9 individual.
 - El capítulo 034 utiliza MEGA (/embed/) y cuenta con miniatura 16:9 individual.
-- Se corrigió la miniatura del capítulo 039 con una imagen directa de una escena del episodio.
+- Se corrigió nuevamente la miniatura del capítulo 039: se eliminó la URL anterior, que apuntaba a una página web y no a un archivo de imagen, y se sustituyó por una URL directa a PNG.
 - Se agregó el capítulo 041 con enlace de Google Drive en formato /preview/ y miniatura individual.
 - Se conserva el diseño y la navegación del sitio.
 
@@ -63,3 +63,30 @@ MINIATURAS 036–040
 
 
 Capítulo 041: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=041
+
+Capítulo 042: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=042
+
+Capítulo 043: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=043
+
+- Se agregó el capítulo 043 con enlace MEGA en formato /embed/ y miniatura individual de una escena del episodio.
+
+Capítulo 044: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=044
+- Se agregó el capítulo 044 con enlace de Google Drive en formato /preview/ y miniatura individual de una escena del episodio.
+
+
+Capítulo 045 agregado:
+Título: Vegeta desaparece?! ¡La amenaza del Vegeta duplicado!
+Proveedor: MEGA (/embed/).
+
+Capítulo 046 agregado:
+Título: Goku contra el Vegeta duplicado! ¿Quién ganará
+Proveedor: MEGA (/embed/).
+Enlace: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=046
+Miniatura: imagen 16:9 de Goku Super Saiyajin Blue correspondiente al episodio 046.
+
+
+Capítulo 047 agregado:
+Título: SOS del futuro: ¡Aparece un nuevo y oscuro enemigo!
+Proveedor: Google Drive (/preview/).
+Miniatura: imagen 16:9 de Trunks del futuro correspondiente al episodio 047.
+Enlace: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=047

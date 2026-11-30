@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "instrucciones": "Catálogo de capítulos 001–041. Miniatura del capítulo 039 corregida y capítulo 041 agregado. MEGA usa /embed/ y Google Drive usa /preview/.",
+  "instrucciones": "Catálogo de capítulos 001–050. Miniatura 039 reemplazada por imagen directa de ABC iview (episodio 39); capítulo 050 agregado. MEGA usa /embed/ y Google Drive usa /preview/.",
   "capitulos": [
     {
       "id": "001",
@@ -273,7 +273,7 @@
       "numero": 39,
       "titulo": "Un Counter-Strike con salto temporal mejorado? ¡Aquí llega el nuevo movimiento de Goku!",
       "embedUrl": "https://drive.google.com/file/d/1ENPATYPFrFQr8gvZv7JBqUMhQLrXjBs-/preview",
-      "thumbnail": "https://www.db-z.com/dragon-ball-super-episode-39/dragon-ball-super-episode-38-26-2/"
+      "thumbnail": "https://cdn.iview.abc.net.au/thumbs/1920/zw/ZW1734A039S00_5c11cafc172ce.jpg"
     },
     {
       "id": "040",
@@ -295,6 +295,62 @@
       "titulo": "Una fiesta de victoria caótica! ¿¡El enfrentamiento final?! ¡Monaka contra Goku!",
       "embedUrl": "https://drive.google.com/file/d/15IzqHQdsRQLS-1-NGSdym8wasacLvb6M/preview",
       "thumbnail": "https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p42/thumb001.png?background=000000&fit=fill&height=432&quality=75&version=1683628889&width=768"
+    },
+    {
+      "id": "043",
+      "numero": 43,
+      "titulo": "La energía de Goku está fuera de control?! La lucha por cuidar de Pan",
+      "embedUrl": "https://mega.nz/embed/KKIG1bBQ#8G8iYF74I90ky4hzb6cz4Ode4QNkYLY7Fs1GN80BRu4",
+      "thumbnail": "https://walter.trakt.tv/images/episodes/002/276/750/screenshots/thumb/cfddffa933.jpg"
+    },
+    {
+      "id": "044",
+      "numero": 44,
+      "titulo": "El sello del planeta Pot-au-feu: secretos del agua sobrehumana desatada!",
+      "embedUrl": "https://drive.google.com/file/d/1NtjyzBSPnUU19Ysij-9vHudz5R7WPtRV/preview",
+      "thumbnail": "https://www.db-z.com/dragon-ball-super-episode-44/dragon-ball-super-episode-44-monaka/"
+    },
+    {
+      "id": "045",
+      "numero": 45,
+      "titulo": "Vegeta desaparece?! ¡La amenaza del Vegeta duplicado!",
+      "embedUrl": "https://mega.nz/embed/KSo0FIpJ#MbC0zPbqnA9wntdoSc220dn7g2AajIyT94csO7m1QSo",
+      "thumbnail": "https://walter.trakt.tv/images/episodes/002/276/752/screenshots/thumb/2dffefb724.jpg"
+    },
+    {
+      "id": "046",
+      "numero": 46,
+      "titulo": "Goku contra el Vegeta duplicado! ¿Quién ganará",
+      "embedUrl": "https://mega.nz/embed/fLoGhZCS#OfCd-AoggPMGqPu6hekuXOg2cmuSQ0NLTdZ3pcy4xWk",
+      "thumbnail": "https://image-cf.kddi-video.com/309/30948abb54d8b364715a5ecdee7a83a3/fit-background-transparent/1776751600/1080x608.png"
+    },
+    {
+      "id": "047",
+      "numero": 47,
+      "titulo": "SOS del futuro: ¡Aparece un nuevo y oscuro enemigo!",
+      "embedUrl": "https://drive.google.com/file/d/1u6RNCApK33z4vxbG_aWSLv4BLqQi0T5n/preview",
+      "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/5Mu9Eq5j6wTxxi9EqfeENA/1200x675.jpg"
+    },
+    {
+      "id": "048",
+      "numero": 48,
+      "titulo": "¡Esperanza! Despierta en el presente, Trunks",
+      "embedUrl": "https://drive.google.com/file/d/15icLGECoIO2w5sIpBp02-kHFHKxQOlmU/preview",
+      "thumbnail": "https://static.eldiario.es/clip/466bc661-af20-4a91-a8ff-eddbec008d60_16-9-aspect-ratio_default_0.png"
+    },
+    {
+      "id": "049",
+      "numero": 49,
+      "titulo": "Un mensaje del futuro: ¡La incursión de Goku Black!",
+      "embedUrl": "https://mega.nz/embed/hWcSWQZb#VuQK1_4lpC41WN5T6Viux0_Z0dBw8bE8K0_Qzg702Ww",
+      "thumbnail": "https://image.animationdigitalnetwork.com/license/dbsuper/tv/web/eps49_1920x1080.jpg"
+    },
+    {
+      "id": "050",
+      "numero": 50,
+      "titulo": "Goku contra Black! ¡Un camino cerrado hacia el futuro",
+      "embedUrl": "https://mega.nz/embed/KTxSmBAQ#9i66c0JSq0RnxB0O_wND4Fv6tt8fOUoYNe0aUJJ8jkA",
+      "thumbnail": "https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p50/thumb001.png?height=720&quality=75&version=1683628889&width=1280"
     }
   ]
 }
