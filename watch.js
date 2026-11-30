@@ -1,6 +1,12 @@
 (() => {
   const params = new URLSearchParams(window.location.search);
   const id = params.get('id');
+  const seriesKey = window.dnxSeriesKey(params.get('serie') || 'super');
+  const seriesInfo = window.DNX_SERIES[seriesKey];
+  const backLink = document.querySelector('.back-link');
+  if (backLink) backLink.href = seriesInfo.page;
+  const brandSeries = document.querySelector('.watch-brand span');
+  if (brandSeries) brandSeries.textContent = '· ' + seriesInfo.name.toUpperCase() + ' LATINO';
 
   const title = document.getElementById('episode-title');
   const number = document.getElementById('episode-number');
@@ -23,7 +29,7 @@
     frame.removeAttribute('src');
   }
 
-  fetch('capitulos.json')
+  fetch(seriesInfo.catalog)
     .then(response => {
       if (!response.ok) throw new Error('No se pudo cargar capitulos.json');
       return response.json();
@@ -44,7 +50,7 @@
       navigation.hidden = false;
       if (currentIndex > 0) {
         const previous = orderedEpisodes[currentIndex - 1];
-        previousButton.href = 'ver.html?id=' + encodeURIComponent(previous.id);
+        previousButton.href = window.dnxSeriesUrl(seriesKey, previous.id);
         previousButton.textContent = '← Anterior';
         previousButton.setAttribute('aria-label', 'Capítulo anterior: ' + previous.numero);
         previousButton.classList.remove('is-disabled');
@@ -57,7 +63,7 @@
       }
       if (currentIndex < orderedEpisodes.length - 1) {
         const next = orderedEpisodes[currentIndex + 1];
-        nextButton.href = 'ver.html?id=' + encodeURIComponent(next.id);
+        nextButton.href = window.dnxSeriesUrl(seriesKey, next.id);
         nextButton.textContent = 'Siguiente →';
         nextButton.setAttribute('aria-label', 'Capítulo siguiente: ' + next.numero);
         nextButton.classList.remove('is-disabled');
@@ -69,7 +75,7 @@
         nextButton.setAttribute('aria-disabled', 'true');
       }
       number.textContent = 'CAPÍTULO ' + String(ep.numero).padStart(3, '0');
-      document.title = number.textContent + ' | ' + ep.titulo + ' | Dragon Ball Super Latino by DNX';
+      document.title = number.textContent + ' | ' + ep.titulo + ' | ' + seriesInfo.name + ' Latino by DNX';
 
       // Ventana móvil de 20 episodios: 9 anteriores + actual + 10 siguientes.
       // En los extremos se muestran únicamente los episodios disponibles.
@@ -81,7 +87,7 @@
         const link = document.createElement('a');
         const isCurrent = String(item.id) === String(ep.id);
         link.className = 'episode-mini' + (isCurrent ? ' is-current' : '');
-        link.href = 'ver.html?id=' + encodeURIComponent(item.id);
+        link.href = window.dnxSeriesUrl(seriesKey, item.id);
         link.setAttribute('aria-label', 'Capítulo ' + String(item.numero).padStart(3, '0') + (isCurrent ? ', capítulo actual' : ''));
         if (isCurrent) link.setAttribute('aria-current', 'page');
 

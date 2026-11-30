@@ -159,3 +159,43 @@ NAVEGACION AMPLIADA DEL REPRODUCTOR
 - La ventana muestra hasta 9 episodios anteriores, el actual y hasta 10 posteriores (20 en total).
 - En el primer episodio no se muestran episodios anteriores; en el último no se muestran posteriores.
 - El episodio actual se resalta y cada miniatura abre directamente su capítulo.
+
+ACTUALIZACIÓN DNX UNIVERSE — CATÁLOGOS MULTISERIE
+
+La portada ahora presenta seis accesos independientes:
+- Dragon Ball Super: capitulos.html y capitulos.json (se conserva el catálogo existente de 60 episodios).
+- Dragon Ball Daima: daima.html y catalogos/daima.json.
+- Súper Dragon Ball Heroes: heroes.html y catalogos/heroes.json.
+- Dragon Ball Beerus: beerus.html y catalogos/beerus.json.
+- Dragon Ball: dragon-ball.html y catalogos/dragon-ball.json.
+- Dragon Ball Z: dragon-ball-z.html y catalogos/dragon-ball-z.json.
+
+Cada serie tiene su propio archivo JSON. Los cinco catálogos nuevos están creados y preparados, pero empiezan vacíos porque todavía no se han proporcionado sus episodios ni enlaces. No se inventaron capítulos.
+
+REPRODUCTOR COMPARTIDO
+- Todas las series utilizan ver.html y watch.js.
+- Los enlaces de reproducción llevan el identificador de serie y el número de episodio, por ejemplo: ver.html?serie=daima&id=001.
+- Se mantiene el reproductor existente para MEGA (/embed/), Google Drive (/preview/) y PorygonSubs (/d/ o /16t/).
+- Los botones Anterior/Siguiente y la lista numérica contextual navegan dentro del catálogo de la serie correspondiente.
+- El catálogo de Dragon Ball Super y sus 60 capítulos existentes se conservan en capitulos.json.
+
+ARCHIVOS ADICIONALES
+- series-config.js: configuración central de las series.
+- catalogos/: JSON independiente para cada una de las cinco nuevas series.
+- daima.html, heroes.html, beerus.html, dragon-ball.html y dragon-ball-z.html: páginas de catálogo individuales.
+
+INSTALACIÓN
+Extrae el ZIP y sube todos los archivos y la carpeta catalogos completa a la raíz del repositorio GitHub. Conserva la estructura de carpetas. No subas únicamente los archivos de la raíz: los JSON dentro de catalogos son necesarios para las nuevas páginas.
+
+
+ACTUALIZACIÓN DNX UNIVERSE — PORTADA Y DRAGON BALL SUPER 2
+- Se eliminó de la portada la sección informativa de tres tarjetas (Catálogo organizado, Acceso individual y Diseño adaptable).
+- Se agregó la tarjeta Dragon Ball Super 2 en la selección de series.
+- Se creó super-2.html como página independiente de catálogo.
+- Se creó catalogos/super-2.json y se registró la serie en series-config.js.
+- La sección está marcada como PRÓXIMAMENTE y permanece vacía; no se inventaron fechas, episodios ni enlaces.
+- Cuando existan episodios confirmados, se agregarán al JSON y el catálogo utilizará el mismo buscador y reproductor DNX (MEGA, Google Drive y PorygonSubs compatibles).
+
+ARCHIVOS NUEVOS
+- super-2.html
+- catalogos/super-2.json
