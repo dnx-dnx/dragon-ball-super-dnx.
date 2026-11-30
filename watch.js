@@ -123,21 +123,11 @@
           throw new Error('El enlace no corresponde a un formato de inserción admitido de MEGA, Google Drive o PorygonSubs.');
         }
 
-        // Protección específica para PorygonSubs.
-        // Se bloquean popups y descargas del iframe, pero se permite la
-        // navegación superior únicamente tras una acción explícita del usuario.
-        // Se conserva la política de referencia predeterminada del navegador:
-        // algunos servidores externos rechazan solicitudes sin Referer.
-        if (host === 'fpgvjbo5k8c8rd.org') {
-          frame.setAttribute(
-            'sandbox',
-            'allow-scripts allow-same-origin allow-forms allow-presentation allow-top-navigation-by-user-activation'
-          );
-          frame.removeAttribute('referrerpolicy');
-        } else {
-          frame.removeAttribute('sandbox');
-          frame.removeAttribute('referrerpolicy');
-        }
+        // PorygonSubs necesita libertad de navegación para completar sus
+        // redirecciones internas. No aplicar sandbox a este proveedor.
+        // Las restricciones generales del navegador siguen vigentes.
+        frame.removeAttribute('sandbox');
+        frame.removeAttribute('referrerpolicy');
         frame.src = url.href;
         frame.hidden = false;
         placeholder.hidden = true;
