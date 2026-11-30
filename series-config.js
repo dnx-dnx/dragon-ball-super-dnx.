@@ -1,6 +1,6 @@
 /* Configuración central de series DNX. Cada serie mantiene su catálogo independiente. */
 window.DNX_SERIES = {
-  super: { name: 'Dragon Ball Super', shortName: 'SUPER', catalog: 'capitulos.json', page: 'capitulos.html' },
+  super: { name: 'Dragon Ball Super', shortName: 'SUPER', catalog: 'catalogos/super.json', page: 'capitulos.html' },
   super2: { name: 'Dragon Ball Super 2', shortName: 'SUPER 2', catalog: 'catalogos/super-2.json', page: 'super-2.html' },
   daima: { name: 'Dragon Ball Daima', shortName: 'DAIMA', catalog: 'catalogos/daima.json', page: 'daima.html' },
   heroes: { name: 'Súper Dragon Ball Heroes', shortName: 'HEROES', catalog: 'catalogos/heroes.json', page: 'heroes.html' },

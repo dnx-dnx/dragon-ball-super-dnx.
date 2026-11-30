@@ -199,3 +199,9 @@ ACTUALIZACIÓN DNX UNIVERSE — PORTADA Y DRAGON BALL SUPER 2
 ARCHIVOS NUEVOS
 - super-2.html
 - catalogos/super-2.json
+
+
+CORRECCIÓN DE CATÁLOGO DRAGON BALL SUPER
+- Se agregó catalogos/super.json con el contenido del catálogo existente capitulos.json.
+- series-config.js ahora apunta a catalogos/super.json para mantener todos los catálogos de series dentro de la carpeta catalogos.
+- Se conserva capitulos.json en la raíz por compatibilidad con versiones anteriores.
