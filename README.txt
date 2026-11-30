@@ -11,13 +11,15 @@ capitulos.json
 README.txt
 
 ACTUALIZACIONES
-- Catálogo integrado con los capítulos 001–034.
+- Catálogo integrado con los capítulos 001–041.
 - Buscador numérico exacto y búsqueda por título sin distinguir tildes ni mayúsculas.
 - Reproductor compatible con enlaces de inserción MEGA (/embed/).
 - Reproductor compatible con Google Drive (/file/d/ID/preview).
 - El capítulo 032 utiliza Google Drive y cuenta con miniatura 16:9 individual.
 - El capítulo 033 utiliza MEGA (/embed/) y cuenta con miniatura 16:9 individual.
 - El capítulo 034 utiliza MEGA (/embed/) y cuenta con miniatura 16:9 individual.
+- Se corrigió la miniatura del capítulo 039 con una imagen directa de una escena del episodio.
+- Se agregó el capítulo 041 con enlace de Google Drive en formato /preview/ y miniatura individual.
 - Se conserva el diseño y la navegación del sitio.
 
 INSTALACIÓN DESDE ANDROID
@@ -58,3 +60,6 @@ Capítulo 040: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=040
 
 MINIATURAS 036–040
 - Se reemplazaron las miniaturas de respaldo por imágenes de escenas correspondientes a los episodios 036–040.
+
+
+Capítulo 041: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=041

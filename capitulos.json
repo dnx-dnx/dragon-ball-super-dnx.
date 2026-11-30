@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "instrucciones": "Catálogo de capítulos 001–040. Miniaturas corregidas para los capítulos 036–040. MEGA usa /embed/ y Google Drive usa /preview/.",
+  "instrucciones": "Catálogo de capítulos 001–041. Miniatura del capítulo 039 corregida y capítulo 041 agregado. MEGA usa /embed/ y Google Drive usa /preview/.",
   "capitulos": [
     {
       "id": "001",
@@ -273,7 +273,7 @@
       "numero": 39,
       "titulo": "Un Counter-Strike con salto temporal mejorado? ¡Aquí llega el nuevo movimiento de Goku!",
       "embedUrl": "https://drive.google.com/file/d/1ENPATYPFrFQr8gvZv7JBqUMhQLrXjBs-/preview",
-      "thumbnail": "https://www.db-z.com/dragon-ball-super-episode-39/dragon-ball-super-episode-38-28-2/"
+      "thumbnail": "https://www.db-z.com/dragon-ball-super-episode-39/dragon-ball-super-episode-38-26-2/"
     },
     {
       "id": "040",
@@ -281,6 +281,20 @@
       "titulo": "Por fin se ha tomado una decisión! ¿Ganará Beerus? ¿O será Champa",
       "embedUrl": "https://drive.google.com/file/d/16-axFneFlb4BGEGxiLWeJM-PipK6BVAF/preview",
       "thumbnail": "https://image.animationdigitalnetwork.com/license/dbsuper/tv/web/eps40_1920x1080.jpg"
+    },
+    {
+      "id": "041",
+      "numero": 41,
+      "titulo": "¡Sal, Dragón Divino! ¡Y concede mi deseo, chon magge!",
+      "embedUrl": "https://drive.google.com/file/d/1DdjlxRe_fK8yo1ta1CtK4eNXDlMrhggu/preview",
+      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2023/04/25/6902941626555.png"
+    },
+    {
+      "id": "042",
+      "numero": 42,
+      "titulo": "Una fiesta de victoria caótica! ¿¡El enfrentamiento final?! ¡Monaka contra Goku!",
+      "embedUrl": "https://drive.google.com/file/d/15IzqHQdsRQLS-1-NGSdym8wasacLvb6M/preview",
+      "thumbnail": "https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p42/thumb001.png?background=000000&fit=fill&height=432&quality=75&version=1683628889&width=768"
     }
   ]
 }
