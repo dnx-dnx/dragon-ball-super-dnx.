@@ -152,3 +152,10 @@ DESCARGA DE VIDEOS
 - No se ofrece un botón universal para extraer y descargar el video desde cualquier reproductor externo.
 - MEGA, Google Drive y PorygonSubs controlan sus propios reproductores y permisos; una página externa no puede leer de forma general el contenido interno de un iframe de otro dominio ni convertirlo siempre en un archivo descargable.
 - Solo se podrá ofrecer descarga directa cuando el proveedor entregue un enlace de descarga autorizado y accesible para ese archivo.
+
+
+NAVEGACION AMPLIADA DEL REPRODUCTOR
+- Debajo de 'Todos los capítulos' aparece una cuadrícula de miniaturas numeradas.
+- La ventana muestra hasta 9 episodios anteriores, el actual y hasta 10 posteriores (20 en total).
+- En el primer episodio no se muestran episodios anteriores; en el último no se muestran posteriores.
+- El episodio actual se resalta y cada miniatura abre directamente su capítulo.

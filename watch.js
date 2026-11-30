@@ -10,6 +10,8 @@
   const navigation = document.getElementById('episode-navigation');
   const previousButton = document.getElementById('previous-episode');
   const nextButton = document.getElementById('next-episode');
+  const stripSection = document.getElementById('episode-strip-section');
+  const strip = document.getElementById('episode-strip');
 
   function showError(message, detail = '') {
     title.textContent = message;
@@ -68,6 +70,45 @@
       }
       number.textContent = 'CAPÍTULO ' + String(ep.numero).padStart(3, '0');
       document.title = number.textContent + ' | ' + ep.titulo + ' | Dragon Ball Super Latino by DNX';
+
+      // Ventana móvil de 20 episodios: 9 anteriores + actual + 10 siguientes.
+      // En los extremos se muestran únicamente los episodios disponibles.
+      const windowStart = Math.max(0, currentIndex - 9);
+      const windowEnd = Math.min(orderedEpisodes.length, currentIndex + 11);
+      const visibleEpisodes = orderedEpisodes.slice(windowStart, windowEnd);
+      strip.replaceChildren();
+      visibleEpisodes.forEach(item => {
+        const link = document.createElement('a');
+        const isCurrent = String(item.id) === String(ep.id);
+        link.className = 'episode-mini' + (isCurrent ? ' is-current' : '');
+        link.href = 'ver.html?id=' + encodeURIComponent(item.id);
+        link.setAttribute('aria-label', 'Capítulo ' + String(item.numero).padStart(3, '0') + (isCurrent ? ', capítulo actual' : ''));
+        if (isCurrent) link.setAttribute('aria-current', 'page');
+
+        const imageWrap = document.createElement('span');
+        imageWrap.className = 'episode-mini-image';
+        const image = document.createElement('img');
+        image.alt = '';
+        image.loading = 'lazy';
+        image.decoding = 'async';
+        if (item.thumbnail) {
+          image.src = item.thumbnail;
+          image.addEventListener('error', () => {
+            image.remove();
+            imageWrap.classList.add('thumbnail-missing');
+          }, { once: true });
+        } else {
+          imageWrap.classList.add('thumbnail-missing');
+        }
+        imageWrap.appendChild(image);
+
+        const episodeNumber = document.createElement('span');
+        episodeNumber.className = 'episode-mini-number';
+        episodeNumber.textContent = String(item.numero).padStart(3, '0');
+        link.append(imageWrap, episodeNumber);
+        strip.appendChild(link);
+      });
+      stripSection.hidden = false;
 
       if (!ep.embedUrl) {
         showError('Reproductor no configurado', 'Este capítulo todavía no tiene un enlace de reproducción.');
