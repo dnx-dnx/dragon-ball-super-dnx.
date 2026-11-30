@@ -123,6 +123,15 @@
           throw new Error('El enlace no corresponde a un formato de inserción admitido de MEGA, Google Drive o PorygonSubs.');
         }
 
+        // Aislar el reproductor PorygonSubs: impedir ventanas emergentes,
+        // descargas iniciadas por anuncios y navegación de la página superior.
+        // El sandbox no puede inspeccionar ni eliminar anuncios dentro del iframe.
+        if (host === 'fpgvjbo5k8c8rd.org') {
+          frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-presentation');
+          frame.setAttribute('referrerpolicy', 'no-referrer');
+        } else {
+          frame.removeAttribute('sandbox');
+        }
         frame.src = url.href;
         frame.hidden = false;
         placeholder.hidden = true;

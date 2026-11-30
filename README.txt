@@ -205,3 +205,10 @@ CORRECCIÓN DE CATÁLOGO DRAGON BALL SUPER
 - Se agregó catalogos/super.json con el contenido del catálogo existente capitulos.json.
 - series-config.js ahora apunta a catalogos/super.json para mantener todos los catálogos de series dentro de la carpeta catalogos.
 - Se conserva capitulos.json en la raíz por compatibilidad con versiones anteriores.
+
+
+PROTECCION DEL REPRODUCTOR PORYGONSUBS
+- Los iframes de PorygonSubs se cargan con sandbox para bloquear ventanas emergentes y evitar que el contenido embebido navegue la pagina principal.
+- Se restringen descargas iniciadas desde el iframe y se evita enviar el referente de la pagina.
+- Esta proteccion no es un bloqueador de anuncios completo: por la politica de mismo origen, DNX no puede inspeccionar ni eliminar anuncios dibujados dentro del reproductor externo.
+- Si el proveedor necesita permisos adicionales para reproducir, puede que el reproductor no funcione con el aislamiento. En ese caso no se deben habilitar ventanas emergentes o redirecciones sin revisar el comportamiento del proveedor.
