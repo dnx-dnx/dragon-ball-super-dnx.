@@ -129,15 +129,14 @@ ACTUALIZACIÓN 059
 - Enlace directo: https://dnx-dnx.github.io/dragon-ball-super-dnx./ver.html?id=059
 
 
-PROCEDIMIENTO OBLIGATORIO PARA ASIGNAR TÍTULOS EN ESPAÑOL
-Cada vez que se reciba un enlace nuevo de un capítulo, no inventar ni deducir el título a partir del proveedor o del nombre del archivo.
-1. Usar el número de capítulo indicado por el usuario para localizar el episodio correspondiente en esta fuente de referencia:
-   https://dragonball.fandom.com/wiki/List_of_Dragon_Ball_Super_episodes
-2. Consultar la ficha/lista del episodio y obtener el título que corresponde exactamente a ese número.
-3. Escribir el título en español. Si la fuente muestra el título en inglés, traducirlo fielmente al español, conservando el sentido y los nombres propios; si existe una denominación oficial en español verificable, preferir esa forma.
-4. Comprobar que el número del episodio coincide antes de modificar capitulos.json. No reutilizar el título de un capítulo vecino.
-5. Si la fuente no está disponible, el número no coincide o el título no puede confirmarse, detener la asignación y pedir aclaración; no publicar un título supuesto.
-6. Después de confirmar el título, convertir el enlace según su proveedor (MEGA /embed/, Google Drive /preview/ o PorygonSubs con la ruta de inserción compatible), añadir el registro consecutivo y verificar que su URL sea única frente a los demás capítulos.
-7. Mantener intactos los registros anteriores salvo que el usuario solicite expresamente corregirlos.
+CORRECCIÓN DE MINIATURAS — CAPÍTULOS 050–060
+- Se asignaron miniaturas individuales a los capítulos 050, 051, 053, 054, 056, 058, 059 y 060.
+- Se sustituyó la miniatura compartida por 053 y 054 por dos imágenes distintas, específicas de cada episodio.
+- Las miniaturas se sirven desde TMDB mediante URLs individuales; el catálogo conserva la propiedad thumbnail para cada episodio.
+- Auditoría 040–060: 21 capítulos, 21 URLs de miniatura no vacías y sin duplicados.
+- Nota: las imágenes se cargan desde el servidor externo; la disponibilidad final depende de ese servicio y de la conexión del visitante.
 
-Esta consulta de la fuente de episodios es parte obligatoria de cada actualización, aunque el usuario envíe únicamente el número de capítulo y el enlace de reproducción.
+
+CORRECCIÓN DE ENLACE — CAPÍTULO 054
+- Se actualizó el enlace de reproducción de PorygonSubs a https://fpgvjbo5k8c8rd.org/d/fwbcrv8edfoj (ruta /d/).
+- Se conserva la miniatura individual del capítulo 054.
