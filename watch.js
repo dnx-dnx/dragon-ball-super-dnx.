@@ -85,27 +85,11 @@
         link.setAttribute('aria-label', 'Capítulo ' + String(item.numero).padStart(3, '0') + (isCurrent ? ', capítulo actual' : ''));
         if (isCurrent) link.setAttribute('aria-current', 'page');
 
-        const imageWrap = document.createElement('span');
-        imageWrap.className = 'episode-mini-image';
-        const image = document.createElement('img');
-        image.alt = '';
-        image.loading = 'lazy';
-        image.decoding = 'async';
-        if (item.thumbnail) {
-          image.src = item.thumbnail;
-          image.addEventListener('error', () => {
-            image.remove();
-            imageWrap.classList.add('thumbnail-missing');
-          }, { once: true });
-        } else {
-          imageWrap.classList.add('thumbnail-missing');
-        }
-        imageWrap.appendChild(image);
-
+        // La lista contextual muestra únicamente números, no miniaturas.
         const episodeNumber = document.createElement('span');
         episodeNumber.className = 'episode-mini-number';
         episodeNumber.textContent = String(item.numero).padStart(3, '0');
-        link.append(imageWrap, episodeNumber);
+        link.appendChild(episodeNumber);
         strip.appendChild(link);
       });
       stripSection.hidden = false;

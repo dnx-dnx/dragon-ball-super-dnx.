@@ -26,66 +26,18 @@
 @media(max-width:520px){.episode-navigation{width:calc(100% - 32px);gap:10px}.episode-nav-btn{min-width:0;flex:1;padding:12px 10px;font-size:14px}.back-link{margin:16px auto 0}}
 
 
-/* Carrusel en cuadrícula de episodios alrededor del capítulo actual */
+/* Navegación compacta por números: sin miniaturas. */
 .episode-strip-section{width:min(820px,calc(100% - 32px));margin:28px auto 0}
 .episode-strip-section[hidden]{display:none}
 .episode-strip-title{margin:0;color:var(--cyan);font:700 13px Orbitron,sans-serif;letter-spacing:.16em;text-align:center}
 .episode-strip-hint{margin:7px 0 16px;color:var(--muted);font-size:14px;text-align:center}
-.episode-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
-.episode-mini{display:flex;min-width:0;flex-direction:column;gap:6px;padding:6px;background:linear-gradient(145deg,#101f35,#091322);border:1px solid #263c58;border-radius:7px;color:var(--text);text-decoration:none;text-align:center;transition:border-color .18s,transform .18s,box-shadow .18s}
-.episode-mini:hover{border-color:var(--cyan);transform:translateY(-2px)}
-.episode-mini.is-current{border:2px solid var(--cyan);padding:5px;box-shadow:0 0 16px #27a9ff44;background:linear-gradient(145deg,#14395a,#0b1c30)}
-.episode-mini-image{display:block;position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:#07101f}
-.episode-mini-image img{display:block;width:100%;height:100%;object-fit:cover}
-.episode-mini-image.thumbnail-missing:after{content:'DNX';position:absolute;inset:0;display:grid;place-items:center;color:var(--cyan);font:700 12px Orbitron;background:radial-gradient(circle,#173c63,#080d1b)}
-.episode-mini-number{font:700 12px Orbitron,sans-serif;color:#b9cce2}
-.episode-mini.is-current .episode-mini-number{color:var(--cyan)}
-@media(max-width:600px){.episode-strip{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.episode-strip-section{width:calc(100% - 24px)}.episode-mini{padding:5px;gap:5px}.episode-mini.is-current{padding:4px}.episode-mini-number{font-size:11px}}
+.episode-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.episode-mini{display:flex;min-width:0;min-height:54px;align-items:center;justify-content:center;padding:10px 6px;background:#101f35;border:1px solid #52647a;border-radius:7px;color:#fff;text-decoration:none;text-align:center;transition:border-color .18s,background .18s,transform .18s}
+.episode-mini:hover{border-color:#fff;background:#263b52;transform:translateY(-2px)}
+.episode-mini-number{font:800 15px/1 Orbitron,sans-serif;color:#fff;letter-spacing:.06em}
+/* El actual destaca por tamaño, doble contorno, etiqueta y contraste, no solo por color. */
+.episode-mini.is-current{grid-column:span 2;position:relative;z-index:1;min-height:78px;padding:9px;border:4px solid #ffd400;outline:2px solid #fff;outline-offset:1px;border-radius:10px;background:#111;box-shadow:0 0 0 3px #000,0 0 0 6px #ffd400,0 5px 18px #000c}
+.episode-mini.is-current::before{content:'▶ CAPÍTULO ACTUAL';display:block;width:100%;margin-right:10px;padding:7px 5px;border-radius:4px;background:#ffd400;color:#111;font:900 10px/1.2 Orbitron,sans-serif;letter-spacing:.03em;text-align:center}
+.episode-mini.is-current .episode-mini-number{display:block;padding:8px 10px;border-radius:4px;background:#fff;color:#111;font:900 19px/1 Orbitron,sans-serif;letter-spacing:.08em}
+@media(max-width:600px){.episode-strip-section{width:calc(100% - 24px)}.episode-strip{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.episode-mini{min-height:48px;padding:8px 4px}.episode-mini-number{font-size:13px}.episode-mini.is-current{min-height:70px;padding:6px}.episode-mini.is-current::before{font-size:9px;padding:6px 2px;margin-right:6px}.episode-mini.is-current .episode-mini-number{font-size:15px;padding:7px 4px}}
 @media(max-width:360px){.episode-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
-
-/* Accesibilidad: capítulo actual identificado por tamaño, forma, borde y texto, no solo por color. */
-.episode-mini.is-current{
-  grid-column:span 2;
-  position:relative;
-  z-index:1;
-  gap:8px;
-  padding:8px;
-  border:4px solid #ffd400;
-  outline:2px solid #ffffff;
-  outline-offset:1px;
-  border-radius:10px;
-  background:#101010;
-  box-shadow:0 0 0 3px #000,0 0 0 6px #ffd400,0 5px 18px #000c;
-  transform:scale(1.025);
-}
-.episode-mini.is-current::before{
-  content:'▶ CAPÍTULO ACTUAL';
-  display:block;
-  width:100%;
-  padding:7px 4px;
-  border-radius:4px;
-  background:#ffd400;
-  color:#111111;
-  font:900 11px/1.2 Orbitron,sans-serif;
-  letter-spacing:.045em;
-}
-.episode-mini.is-current .episode-mini-image{
-  border:2px solid #ffffff;
-  border-radius:3px;
-}
-.episode-mini.is-current .episode-mini-number{
-  display:block;
-  width:100%;
-  padding:7px 4px;
-  border-radius:4px;
-  background:#ffffff;
-  color:#111111;
-  font:900 16px/1.1 Orbitron,sans-serif;
-  letter-spacing:.08em;
-}
-.episode-mini.is-current:hover{transform:scale(1.04);border-color:#ffd400}
-@media(max-width:600px){
-  .episode-mini.is-current{padding:6px;gap:6px}
-  .episode-mini.is-current::before{font-size:10px;padding:6px 2px}
-  .episode-mini.is-current .episode-mini-number{font-size:14px;padding:6px 2px}
-}
