@@ -13,18 +13,32 @@
   const frame = document.getElementById('mega-player');
   const skipIntroButton = document.getElementById('skip-intro');
   let introButtonTimer = null;
+  let introButtonActive = false;
 
-  // Prueba visual: el botón aparece durante 15 segundos desde que el iframe
-  // termina de cargar. Los reproductores externos no permiten detectar con
-  // precisión el instante de inicio ni controlar su línea de tiempo.
-  function showIntroButtonForTest() {
-    if (!skipIntroButton) return;
+  // Inicia la ventana al detectar que el usuario interactúa con el iframe.
+  // Los proveedores externos no notifican directamente el evento "play";
+  // el cambio de foco es la señal disponible desde la página contenedora.
+  function showIntroButtonAfterPlaybackInteraction() {
+    if (!skipIntroButton || introButtonActive) return;
+    introButtonActive = true;
     if (introButtonTimer) window.clearTimeout(introButtonTimer);
     skipIntroButton.hidden = false;
     introButtonTimer = window.setTimeout(() => {
       skipIntroButton.hidden = true;
-    }, 15000);
+      introButtonActive = false;
+    }, 20000);
   }
+
+  // Al tocar/clicar dentro de un iframe externo, normalmente el foco pasa
+  // al reproductor y la ventana DNX pierde el foco. No se usa el evento load:
+  // el contador no comienza al abrir ni al cargar la página.
+  window.addEventListener('blur', () => {
+    window.setTimeout(() => {
+      if (document.activeElement === frame) {
+        showIntroButtonAfterPlaybackInteraction();
+      }
+    }, 150);
+  });
 
   if (skipIntroButton) {
     skipIntroButton.addEventListener('click', () => {
@@ -56,11 +70,10 @@
 
       skipIntroButton.hidden = true;
       if (introButtonTimer) window.clearTimeout(introButtonTimer);
+      introButtonActive = false;
       note.textContent = 'Se solicitó avanzar al minuto 01:24. Si el reproductor externo no admite el control remoto, el salto puede no ejecutarse.';
     });
   }
-
-  frame.addEventListener('load', showIntroButtonForTest);
 
   const placeholder = document.getElementById('player-placeholder');
   const note = document.getElementById('player-note');
@@ -80,6 +93,7 @@
     frame.removeAttribute('src');
     if (skipIntroButton) skipIntroButton.hidden = true;
     if (introButtonTimer) window.clearTimeout(introButtonTimer);
+    introButtonActive = false;
   }
 
   fetch(seriesInfo.catalog)
