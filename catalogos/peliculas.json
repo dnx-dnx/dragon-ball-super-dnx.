@@ -1,6 +1,14 @@
 {
   "version": 1,
   "serie": "Películas Dragon Ball",
-  "instrucciones": "Catálogo independiente de películas. Agrega cada película confirmada con id, numero, titulo, embedUrl y thumbnail. El reproductor compartido de DNX admite los proveedores ya configurados.",
-  "peliculas": []
+  "instrucciones": "Catálogo independiente de películas. Cada elemento usa id, numero, titulo, embedUrl y thumbnail.",
+  "capitulos": [
+    {
+      "id": "001",
+      "numero": 1,
+      "titulo": "Dragon Ball Z: El plan para erradicar a los Saiyajin",
+      "embedUrl": "https://www.youtube.com/embed/oAPlArjH3zU",
+      "thumbnail": "https://i.ytimg.com/vi/oAPlArjH3zU/hqdefault.jpg"
+    }
+  ]
 }
