@@ -6,7 +6,8 @@ window.DNX_SERIES = {
   heroes: { name: 'Súper Dragon Ball Heroes', shortName: 'HEROES', catalog: 'catalogos/heroes.json', page: 'heroes.html' },
   beerus: { name: 'Dragon Ball Beerus', shortName: 'BEERUS', catalog: 'catalogos/beerus.json', page: 'beerus.html' },
   dragonball: { name: 'Dragon Ball', shortName: 'DRAGON BALL', catalog: 'catalogos/dragon-ball.json', page: 'dragon-ball.html' },
-  dragonballz: { name: 'Dragon Ball Z', shortName: 'DRAGON BALL Z', catalog: 'catalogos/dragon-ball-z.json', page: 'dragon-ball-z.html' }
+  dragonballz: { name: 'Dragon Ball Z', shortName: 'DRAGON BALL Z', catalog: 'catalogos/dragon-ball-z.json', page: 'dragon-ball-z.html' },
+  peliculas: { name: 'Películas Dragon Ball', shortName: 'PELÍCULAS', catalog: 'catalogos/peliculas.json', page: 'peliculas.html' }
 };
 window.dnxSeriesKey = function(value) {
   return Object.prototype.hasOwnProperty.call(window.DNX_SERIES, value) ? value : 'super';

@@ -207,8 +207,11 @@ CORRECCIÓN DE CATÁLOGO DRAGON BALL SUPER
 - Se conserva capitulos.json en la raíz por compatibilidad con versiones anteriores.
 
 
-PROTECCION DEL REPRODUCTOR PORYGONSUBS
-- Los iframes de PorygonSubs se cargan con sandbox para bloquear ventanas emergentes y evitar que el contenido embebido navegue la pagina principal.
-- Se restringen descargas iniciadas desde el iframe y se evita enviar el referente de la pagina.
-- Esta proteccion no es un bloqueador de anuncios completo: por la politica de mismo origen, DNX no puede inspeccionar ni eliminar anuncios dibujados dentro del reproductor externo.
-- Si el proveedor necesita permisos adicionales para reproducir, puede que el reproductor no funcione con el aislamiento. En ese caso no se deben habilitar ventanas emergentes o redirecciones sin revisar el comportamiento del proveedor.
+ACTUALIZACIÓN — NUEVA SECCIÓN PELÍCULAS DRAGON BALL
+- Se agregó la tarjeta 08 «PELÍCULAS DRAGON BALL» en index.html, al mismo nivel que las demás series.
+- Se creó peliculas.html como página de catálogo independiente.
+- Se creó catalogos/peliculas.json para almacenar las películas.
+- Se registró la nueva sección en series-config.js con la clave «peliculas».
+- La sección empieza vacía intencionalmente: todavía no se proporcionaron títulos, enlaces ni miniaturas de películas.
+- Cada película podrá usar el reproductor compartido ver.html y los proveedores que ya admite DNX, agregando su id, numero, titulo, embedUrl y thumbnail al JSON.
+- Para instalar, subir los archivos modificados index.html y series-config.js, el nuevo peliculas.html y la nueva carpeta/archivo catalogos/peliculas.json, conservando la estructura de carpetas.
