@@ -215,3 +215,28 @@ ACTUALIZACIÓN — NUEVA SECCIÓN PELÍCULAS DRAGON BALL
 - La sección empieza vacía intencionalmente: todavía no se proporcionaron títulos, enlaces ni miniaturas de películas.
 - Cada película podrá usar el reproductor compartido ver.html y los proveedores que ya admite DNX, agregando su id, numero, titulo, embedUrl y thumbnail al JSON.
 - Para instalar, subir los archivos modificados index.html y series-config.js, el nuevo peliculas.html y la nueva carpeta/archivo catalogos/peliculas.json, conservando la estructura de carpetas.
+
+
+ACTUALIZACIÓN — PRIMERA PELÍCULA YOUTUBE
+- Se agregó la película 001: Dragon Ball Z: El plan para erradicar a los Saiyajin.
+- Proveedor: YouTube.
+- URL de inserción: https://www.youtube.com/embed/oAPlArjH3zU
+- Miniatura: https://i.ytimg.com/vi/oAPlArjH3zU/hqdefault.jpg
+- watch.js ahora reconoce URLs de inserción youtube.com/embed/ con ID de 11 caracteres.
+- app.js muestra el contador y la acción como películas dentro del catálogo Películas Dragon Ball.
+- El reproductor compartido muestra «PELÍCULA» en lugar de «CAPÍTULO» para esta sección.
+- La reproducción requiere que YouTube y el propietario del video permitan la inserción externa.
+- Para instalar: reemplaza watch.js, app.js, ver.html, peliculas.html y catalogos/peliculas.json. Todos los archivos de raíz van a la raíz; peliculas.json va dentro de catalogos.
+
+
+ACTUALIZACIÓN FINAL — PELÍCULA 001 CON URL PROPIA DNX
+- Película: Dragon Ball Z: El plan para erradicar a los Saiyajin.
+- ID de YouTube: oAPlArjH3zU.
+- Enlace de inserción guardado en catalogos/peliculas.json: https://www.youtube.com/embed/oAPlArjH3zU
+- La página de catálogo es peliculas.html.
+- La URL directa y compartible del reproductor DNX es: ver.html?serie=peliculas&id=001
+- La navegación usa el reproductor compartido ver.html; no se crea una copia separada del reproductor.
+- watch.js reconoce YouTube embed, MEGA, Google Drive y PorygonSubs.
+- La inserción de YouTube puede reproducirse siempre que el video permita la inserción externa.
+- Archivos modificados para esta actualización: app.js, watch.js, ver.html y catalogos/peliculas.json.
+- No se modifican los catálogos ni los enlaces de las demás series.

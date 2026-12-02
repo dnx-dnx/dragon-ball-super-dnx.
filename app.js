@@ -32,12 +32,18 @@ function normalizeText(value) {
 
 function render(items, initial = false) {
   list.innerHTML = '';
-  count.textContent = items.length + (items.length === 1 ? ' capítulo' : ' capítulos');
+  count.textContent = items.length + (seriesKey === 'peliculas'
+    ? (items.length === 1 ? ' película' : ' películas')
+    : (items.length === 1 ? ' capítulo' : ' capítulos'));
   if (!items.length) {
     empty.hidden = false;
     empty.textContent = initial
-      ? 'Este catálogo todavía no tiene capítulos. Los episodios se agregarán aquí cuando estén disponibles.'
-      : 'No hay capítulos que coincidan. Revisa la búsqueda.';
+      ? (seriesKey === 'peliculas'
+          ? 'Todavía no hay películas en este catálogo. Se agregarán cuando estén disponibles.'
+          : 'Este catálogo todavía no tiene capítulos. Los episodios se agregarán aquí cuando estén disponibles.')
+      : (seriesKey === 'peliculas'
+          ? 'No hay películas que coincidan. Revisa la búsqueda.'
+          : 'No hay capítulos que coincidan. Revisa la búsqueda.');
     return;
   }
   empty.hidden = true;
@@ -45,13 +51,13 @@ function render(items, initial = false) {
     const link = document.createElement('a');
     link.className = 'episode-card';
     link.href = window.dnxSeriesUrl(seriesKey, ep.id);
-    link.setAttribute('aria-label', 'Abrir capítulo ' + String(ep.numero ?? ep.id).padStart(3, '0') + ': ' + (ep.titulo ?? ''));
+    link.setAttribute('aria-label', 'Abrir ' + (seriesKey === 'peliculas' ? 'película ' : 'capítulo ') + String(ep.numero ?? ep.id).padStart(3, '0') + ': ' + (ep.titulo ?? ''));
     const imageWrap = document.createElement('span');
     imageWrap.className = 'episode-thumb-wrap';
     const image = document.createElement('img');
     image.className = 'episode-thumb';
     image.src = ep.thumbnail || '';
-    image.alt = 'Escena del capítulo ' + String(ep.numero ?? ep.id).padStart(3, '0');
+    image.alt = (seriesKey === 'peliculas' ? 'Cartel de película ' : 'Escena del capítulo ') + String(ep.numero ?? ep.id).padStart(3, '0');
     image.loading = 'lazy';
     image.decoding = 'async';
     image.onerror = () => { imageWrap.classList.add('thumbnail-missing'); image.remove(); };
@@ -64,7 +70,7 @@ function render(items, initial = false) {
     const title = document.createElement('strong');
     title.textContent = ep.titulo ?? '';
     const subtitle = document.createElement('small');
-    subtitle.textContent = 'Abrir reproductor';
+    subtitle.textContent = seriesKey === 'peliculas' ? 'Reproducir película' : 'Abrir reproductor';
     details.append(title, subtitle);
     const arrow = document.createElement('span');
     arrow.className = 'episode-arrow';

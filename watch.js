@@ -3,10 +3,13 @@
   const id = params.get('id');
   const seriesKey = window.dnxSeriesKey(params.get('serie') || 'super');
   const seriesInfo = window.DNX_SERIES[seriesKey];
+  const isMovieCatalog = seriesKey === 'peliculas';
+  const itemLabel = isMovieCatalog ? 'PELÍCULA' : 'CAPÍTULO';
+  const itemPlural = isMovieCatalog ? 'PELÍCULAS' : 'CAPÍTULOS';
   const backLink = document.querySelector('.back-link');
   if (backLink) backLink.href = seriesInfo.page;
   const brandSeries = document.querySelector('.watch-brand span');
-  if (brandSeries) brandSeries.textContent = '· ' + seriesInfo.name.toUpperCase() + ' LATINO';
+  if (brandSeries) brandSeries.textContent = '· ' + seriesInfo.name.toUpperCase();
 
   const title = document.getElementById('episode-title');
   const number = document.getElementById('episode-number');
@@ -41,8 +44,8 @@
       const ep = currentIndex >= 0 ? orderedEpisodes[currentIndex] : null;
 
       if (!ep) {
-        showError('Capítulo no encontrado');
-        number.textContent = 'El identificador no existe en el catálogo.';
+        showError(isMovieCatalog ? 'Película no encontrada' : 'Capítulo no encontrado');
+        number.textContent = isMovieCatalog ? 'El identificador no existe en el catálogo de películas.' : 'El identificador no existe en el catálogo.';
         return;
       }
 
@@ -52,7 +55,7 @@
         const previous = orderedEpisodes[currentIndex - 1];
         previousButton.href = window.dnxSeriesUrl(seriesKey, previous.id);
         previousButton.textContent = '← Anterior';
-        previousButton.setAttribute('aria-label', 'Capítulo anterior: ' + previous.numero);
+        previousButton.setAttribute('aria-label', (isMovieCatalog ? 'Película anterior: ' : 'Capítulo anterior: ') + previous.numero);
         previousButton.classList.remove('is-disabled');
         previousButton.removeAttribute('aria-disabled');
       } else {
@@ -65,7 +68,7 @@
         const next = orderedEpisodes[currentIndex + 1];
         nextButton.href = window.dnxSeriesUrl(seriesKey, next.id);
         nextButton.textContent = 'Siguiente →';
-        nextButton.setAttribute('aria-label', 'Capítulo siguiente: ' + next.numero);
+        nextButton.setAttribute('aria-label', (isMovieCatalog ? 'Película siguiente: ' : 'Capítulo siguiente: ') + next.numero);
         nextButton.classList.remove('is-disabled');
         nextButton.removeAttribute('aria-disabled');
       } else {
@@ -74,8 +77,8 @@
         nextButton.classList.add('is-disabled');
         nextButton.setAttribute('aria-disabled', 'true');
       }
-      number.textContent = 'CAPÍTULO ' + String(ep.numero).padStart(3, '0');
-      document.title = number.textContent + ' | ' + ep.titulo + ' | ' + seriesInfo.name + ' Latino by DNX';
+      number.textContent = itemLabel + ' ' + String(ep.numero).padStart(3, '0');
+      document.title = number.textContent + ' | ' + ep.titulo + ' | DNX';
 
       // Ventana móvil de 20 episodios: 9 anteriores + actual + 10 siguientes.
       // En los extremos se muestran únicamente los episodios disponibles.
@@ -88,7 +91,7 @@
         const isCurrent = String(item.id) === String(ep.id);
         link.className = 'episode-mini' + (isCurrent ? ' is-current' : '');
         link.href = window.dnxSeriesUrl(seriesKey, item.id);
-        link.setAttribute('aria-label', 'Capítulo ' + String(item.numero).padStart(3, '0') + (isCurrent ? ', capítulo actual' : ''));
+        link.setAttribute('aria-label', (isMovieCatalog ? 'Película ' : 'Capítulo ') + String(item.numero).padStart(3, '0') + (isCurrent ? (isMovieCatalog ? ', película actual' : ', capítulo actual') : ''));
         if (isCurrent) link.setAttribute('aria-current', 'page');
 
         // La lista contextual muestra únicamente números, no miniaturas.
@@ -99,6 +102,12 @@
         strip.appendChild(link);
       });
       stripSection.hidden = false;
+      const stripTitle = stripSection.querySelector('.episode-strip-title');
+      const stripHint = stripSection.querySelector('.episode-strip-hint');
+      if (stripTitle) stripTitle.textContent = 'EXPLORAR ' + itemPlural;
+      if (stripHint) stripHint.textContent = isMovieCatalog
+        ? 'Selecciona una película para reproducirla.'
+        : 'Selecciona el número de un capítulo para abrirlo.';
 
       if (!ep.embedUrl) {
         showError('Reproductor no configurado', 'Este capítulo todavía no tiene un enlace de reproducción.');
@@ -119,8 +128,11 @@
         } else if (host === 'fpgvjbo5k8c8rd.org' &&
                    /^\/(?:16t|d)\/[A-Za-z0-9_-]+\/?$/.test(url.pathname)) {
           providerNote = 'Reproductor externo de PorygonSubs. La reproducción depende de que el servidor permita la inserción en otros sitios.';
+        } else if ((host === 'www.youtube.com' || host === 'youtube.com') &&
+                   /^\/embed\/[A-Za-z0-9_-]{11}\/?$/.test(url.pathname)) {
+          providerNote = 'Reproductor de YouTube. La reproducción depende de que el propietario del video permita la inserción.';
         } else {
-          throw new Error('El enlace no corresponde a un formato de inserción admitido de MEGA, Google Drive o PorygonSubs.');
+          throw new Error('El enlace no corresponde a un formato de inserción admitido de MEGA, Google Drive, PorygonSubs o YouTube.');
         }
 
         // PorygonSubs necesita libertad de navegación para completar sus
@@ -128,6 +140,7 @@
         // Las restricciones generales del navegador siguen vigentes.
         frame.removeAttribute('sandbox');
         frame.removeAttribute('referrerpolicy');
+        frame.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen');
         frame.src = url.href;
         frame.hidden = false;
         placeholder.hidden = true;
@@ -138,6 +151,6 @@
       }
     })
     .catch(() => {
-      showError('No se pudo cargar el capítulo', 'Comprueba que capitulos.json esté publicado en la raíz del repositorio.');
+      showError(isMovieCatalog ? 'No se pudo cargar la película' : 'No se pudo cargar el capítulo', 'Comprueba que el catálogo correspondiente esté publicado dentro de la carpeta catalogos.');
     });
 })();
