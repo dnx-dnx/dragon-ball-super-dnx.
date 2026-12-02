@@ -11,6 +11,57 @@
   const title = document.getElementById('episode-title');
   const number = document.getElementById('episode-number');
   const frame = document.getElementById('mega-player');
+  const skipIntroButton = document.getElementById('skip-intro');
+  let introButtonTimer = null;
+
+  // Prueba visual: el botón aparece durante 15 segundos desde que el iframe
+  // termina de cargar. Los reproductores externos no permiten detectar con
+  // precisión el instante de inicio ni controlar su línea de tiempo.
+  function showIntroButtonForTest() {
+    if (!skipIntroButton) return;
+    if (introButtonTimer) window.clearTimeout(introButtonTimer);
+    skipIntroButton.hidden = false;
+    introButtonTimer = window.setTimeout(() => {
+      skipIntroButton.hidden = true;
+    }, 15000);
+  }
+
+  if (skipIntroButton) {
+    skipIntroButton.addEventListener('click', () => {
+      // Intento de salto al segundo 84. Si el proveedor permite acceso al
+      // elemento de video, se ajusta currentTime. En iframes de otro dominio
+      // el navegador puede bloquearlo; también se envían mensajes habituales
+      // de búsqueda temporal a reproductores que implementen postMessage.
+      let seekRequested = false;
+      try {
+        const doc = frame.contentDocument || frame.contentWindow.document;
+        const video = doc && doc.querySelector('video');
+        if (video) {
+          video.currentTime = 84;
+          if (typeof video.play === 'function') video.play().catch(() => {});
+          seekRequested = true;
+        }
+      } catch (error) {
+        // Acceso bloqueado por política de mismo origen: continuar con postMessage.
+      }
+
+      try {
+        frame.contentWindow.postMessage({ type: 'seek', seconds: 84, currentTime: 84 }, '*');
+        frame.contentWindow.postMessage({ event: 'command', func: 'seekTo', args: [84, true] }, '*');
+        frame.contentWindow.postMessage({ method: 'setCurrentTime', value: 84 }, '*');
+        seekRequested = true;
+      } catch (error) {
+        // El navegador/proveedor puede rechazar la comunicación.
+      }
+
+      skipIntroButton.hidden = true;
+      if (introButtonTimer) window.clearTimeout(introButtonTimer);
+      note.textContent = 'Se solicitó avanzar al minuto 01:24. Si el reproductor externo no admite el control remoto, el salto puede no ejecutarse.';
+    });
+  }
+
+  frame.addEventListener('load', showIntroButtonForTest);
+
   const placeholder = document.getElementById('player-placeholder');
   const note = document.getElementById('player-note');
   const navigation = document.getElementById('episode-navigation');
@@ -27,6 +78,8 @@
       detail || 'Vuelve al catálogo y selecciona un capítulo disponible.';
     frame.hidden = true;
     frame.removeAttribute('src');
+    if (skipIntroButton) skipIntroButton.hidden = true;
+    if (introButtonTimer) window.clearTimeout(introButtonTimer);
   }
 
   fetch(seriesInfo.catalog)

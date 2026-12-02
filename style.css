@@ -66,3 +66,27 @@
 .coming-soon-mark { display: inline-block; padding: 8px 14px; border: 1px solid rgba(89, 224, 255, .55); border-radius: 999px; color: #66e6ff; letter-spacing: .16em; font-weight: 800; }
 .coming-soon-panel h2 { margin: 22px 0 10px; color: #f4f8ff; letter-spacing: .12em; }
 .coming-soon-panel p { color: #aab8cc; line-height: 1.7; margin: 0 auto 24px; max-width: 560px; }
+
+
+/* Botón flotante de prueba para omitir intro */
+.video-shell{position:relative}
+.skip-intro-btn{
+  position:absolute;
+  right:14px;
+  bottom:18px;
+  z-index:20;
+  border:1px solid #55e6ff;
+  border-radius:999px;
+  padding:11px 15px;
+  background:linear-gradient(110deg,#0879c5,#07518e);
+  color:#fff;
+  font:800 12px Orbitron,sans-serif;
+  letter-spacing:.04em;
+  box-shadow:0 4px 18px #000b;
+  cursor:pointer;
+}
+.skip-intro-btn:hover{background:linear-gradient(110deg,#119eea,#0879c5);transform:translateY(-1px)}
+.skip-intro-btn[hidden]{display:none}
+@media(max-width:520px){
+  .skip-intro-btn{right:9px;bottom:12px;padding:9px 11px;font-size:10px}
+}
