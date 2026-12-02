@@ -66,15 +66,3 @@
 .coming-soon-mark { display: inline-block; padding: 8px 14px; border: 1px solid rgba(89, 224, 255, .55); border-radius: 999px; color: #66e6ff; letter-spacing: .16em; font-weight: 800; }
 .coming-soon-panel h2 { margin: 22px 0 10px; color: #f4f8ff; letter-spacing: .12em; }
 .coming-soon-panel p { color: #aab8cc; line-height: 1.7; margin: 0 auto 24px; max-width: 560px; }
-
-
-/* Control temporal de diagnóstico para probar la comunicación con MEGA */
-.video-shell{position:relative}
-.seek-test-btn{
-  position:absolute;right:12px;bottom:14px;z-index:30;
-  border:1px solid #55e6ff;border-radius:999px;padding:10px 13px;
-  background:#075b91;color:#fff;font:800 11px Orbitron,sans-serif;
-  box-shadow:0 3px 14px #000b;cursor:pointer
-}
-.seek-test-btn[hidden]{display:none}
-@media(max-width:520px){.seek-test-btn{right:8px;bottom:9px;padding:9px 10px;font-size:9px}}

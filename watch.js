@@ -11,62 +11,8 @@
   const title = document.getElementById('episode-title');
   const number = document.getElementById('episode-number');
   const frame = document.getElementById('mega-player');
-  const seekTestButton = document.getElementById('seek-test');
-  let activeProvider = '';
   const placeholder = document.getElementById('player-placeholder');
   const note = document.getElementById('player-note');
-
-  // Prueba experimental de comunicación con el iframe de MEGA.
-  // No accede al contenido interno del iframe; solo envía mensajes postMessage.
-  if (seekTestButton) {
-    seekTestButton.addEventListener('click', () => {
-      if (activeProvider !== 'mega' || !frame.contentWindow) {
-        note.textContent = 'La prueba de salto solo está habilitada para capítulos alojados en MEGA.';
-        return;
-      }
-
-      const targetSeconds = 84;
-      const targetOrigin = 'https://mega.nz';
-      let responseSeen = false;
-      const onMessage = (event) => {
-        if (event.source !== frame.contentWindow) return;
-        responseSeen = true;
-        let detail = '';
-        try {
-          detail = typeof event.data === 'string' ? event.data : JSON.stringify(event.data);
-        } catch (_) {}
-        note.textContent = 'MEGA respondió al mensaje. Respuesta: ' + String(detail).slice(0, 180);
-        window.removeEventListener('message', onMessage);
-      };
-      window.addEventListener('message', onMessage);
-
-      // Distintos formatos usados por APIs de reproductores embebidos.
-      // Se prueban solo tras pulsar expresamente el botón.
-      const messages = [
-        { seek: targetSeconds },
-        { method: 'setCurrentTime', value: targetSeconds },
-        { method: 'seekTo', value: targetSeconds },
-        { event: 'command', func: 'seekTo', args: [targetSeconds, true] },
-        JSON.stringify({ seek: targetSeconds }),
-        JSON.stringify({ method: 'setCurrentTime', value: targetSeconds }),
-        JSON.stringify({ method: 'seekTo', value: targetSeconds })
-      ];
-
-      try {
-        messages.forEach(message => frame.contentWindow.postMessage(message, targetOrigin));
-      } catch (error) {
-        note.textContent = 'El navegador no permitió enviar la instrucción: ' + error.message;
-        window.removeEventListener('message', onMessage);
-        return;
-      }
-
-      note.textContent = 'Se enviaron instrucciones de prueba para saltar a 01:24. Comprueba si el video avanzó. Si no avanzó, MEGA no está aceptando estos formatos de control. La ausencia de respuesta no demuestra por sí sola que no exista otra API.';
-      window.setTimeout(() => {
-        if (!responseSeen) window.removeEventListener('message', onMessage);
-      }, 3000);
-    });
-  }
-
   const navigation = document.getElementById('episode-navigation');
   const previousButton = document.getElementById('previous-episode');
   const nextButton = document.getElementById('next-episode');
@@ -81,7 +27,6 @@
       detail || 'Vuelve al catálogo y selecciona un capítulo disponible.';
     frame.hidden = true;
     frame.removeAttribute('src');
-    if (seekTestButton) seekTestButton.hidden = true;
   }
 
   fetch(seriesInfo.catalog)
@@ -167,18 +112,12 @@
 
         if ((host === 'mega.nz' || host === 'www.mega.nz') &&
             url.pathname.startsWith('/embed/')) {
-          activeProvider = 'mega';
-          if (seekTestButton) seekTestButton.hidden = false;
-          providerNote = 'Reproductor de MEGA. Prueba experimental: el botón intentará solicitar un salto a 01:24.';
+          providerNote = 'Reproductor de MEGA. Si solicita una acción, sigue las indicaciones del proveedor.';
         } else if ((host === 'drive.google.com' || host === 'www.drive.google.com') &&
                    /^\/file\/d\/[A-Za-z0-9_-]+\/preview\/?$/.test(url.pathname)) {
-          activeProvider = 'drive';
-          if (seekTestButton) seekTestButton.hidden = true;
           providerNote = 'Reproductor de Google Drive. El archivo debe tener permiso de acceso para quienes tengan el enlace.';
         } else if (host === 'fpgvjbo5k8c8rd.org' &&
                    /^\/(?:16t|d)\/[A-Za-z0-9_-]+\/?$/.test(url.pathname)) {
-          activeProvider = 'porygon';
-          if (seekTestButton) seekTestButton.hidden = true;
           providerNote = 'Reproductor externo de PorygonSubs. La reproducción depende de que el servidor permita la inserción en otros sitios.';
         } else {
           throw new Error('El enlace no corresponde a un formato de inserción admitido de MEGA, Google Drive o PorygonSubs.');
