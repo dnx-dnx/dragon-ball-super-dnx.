@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "serie": "Películas Dragon Ball",
+  "instrucciones": "Catálogo independiente de películas. Agrega cada película confirmada con id, numero, titulo, embedUrl y thumbnail. El reproductor compartido de DNX admite los proveedores ya configurados.",
+  "peliculas": []
+}
