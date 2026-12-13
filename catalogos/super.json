@@ -1,426 +1,792 @@
 {
-  "version": 3,
-  "instrucciones": "Capítulos DNX conectados al reproductor oficial de CineFlix para Dragon Ball Super (TMDB 62715). Cada registro conserva su ID, número, título y miniatura; embedUrl apunta a temporada 1 y al episodio correspondiente.",
+  "version": 4,
+  "instrucciones": "Catálogo dinámico de Dragon Ball Super: 131 episodios de la temporada 1. Se eliminaron los 60 registros anteriores y los enlaces externos anteriores. Cada episodio se reproduce directamente desde CineFlix (TMDB 62715), en orden 1–131. Los títulos descriptivos y miniaturas no se inventan: se muestran números de episodio hasta integrar metadatos oficiales.",
   "capitulos": [
     {
       "id": "001",
       "numero": 1,
-      "titulo": "El Premio Mundial de la Paz. ¿Quién se quedará con los 100 millones de Zenis?",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/1?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/mQwqbaoxaEJdi5xNMnWpt02Y6Bd.jpg?d=640x360&q=80"
+      "titulo": "Episodio 1",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/1?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "002",
       "numero": 2,
-      "titulo": "¡Vacaciones en un resort! ¿Vegeta irá a un viaje familiar?",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/2?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/6D19DLwM0PG1ECTnWvItyYu1DVV.jpg?d=640x360&q=80"
+      "titulo": "Episodio 2",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/2?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "003",
       "numero": 3,
-      "titulo": "¿En dónde está la otra mitad del sueño? ¡Buscando al Super Saiyajin fase Dios!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/3?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/i2XklGnEBERZ3JPV3219vCPhjRT.jpg?d=640x360&q=80"
+      "titulo": "Episodio 3",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/3?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "004",
       "numero": 4,
-      "titulo": "¡Vamos por las Esferas del Dragón! ¡La pandilla de Pilaf hace de las suyas!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/4?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/4wdZEIzYmQKMkN9zjU3VLPMaBmY.jpg?d=640x360&q=80"
+      "titulo": "Episodio 4",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/4?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "005",
       "numero": 5,
-      "titulo": "¡La pelea decisiva en el planeta Kaio-sama! ¡Gokú contra el dios de la destrucción, Bills!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/5?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/x7zkqoFkEs4llfNW6iturv2b7kv.jpg?d=640x360&q=80"
+      "titulo": "Episodio 5",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/5?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "006",
       "numero": 6,
-      "titulo": "¡No hagas enojar al Dios de la Destrucción! ¡Una emocionante fiesta de cumpleaños!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/6?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/nVyscQsYV5mfTfiFhzkZeT5ewmz.jpg?d=640x360&q=80"
+      "titulo": "Episodio 6",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/6?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "007",
       "numero": 7,
-      "titulo": "¡Nadie toca a mi Bulma!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/7?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/6BFIhumOY0SGhyHLFOiiowSKrAZ.jpg?d=640x360&q=80"
+      "titulo": "Episodio 7",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/7?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "008",
       "numero": 8,
-      "titulo": "¡Gokú regresa! ¿La última oportunidad otorgada por el Señor Bills?",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/8?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/yjNrQ5SuNrrlIBQZ1ZG0qsOrFX5.jpg?d=640x360&q=80"
+      "titulo": "Episodio 8",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/8?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "009",
       "numero": 9,
-      "titulo": "¡Lamento la espera, señor Bills! ¡El Super Saiyajin fase Dios ha aparecido!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/9?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/dtPbhwpbZcjLOahkKj2QXkeaUyd.jpg?d=640x360&q=80"
+      "titulo": "Episodio 9",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/9?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "010",
       "numero": 10,
-      "titulo": "¡Muéstralo, Gokú! ¡El poder del Super Saiyajin Dios!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/10?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/cyAEMV5X4N6cp5PTlqvAI8CBBrW.jpg?d=640x360&q=80"
+      "titulo": "Episodio 10",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/10?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "011",
       "numero": 11,
-      "titulo": "Continue, señor Bills",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/11?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/icjxZcyrPmDBcdO7jZWzLluxvzE.jpg?d=640x360&q=80"
+      "titulo": "Episodio 11",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/11?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "012",
       "numero": 12,
-      "titulo": "El universo se hará añicos",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/12?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/9lpPjLqQFIzPyH0s1YFFOdCCRhZ.jpg?d=640x360&q=80"
+      "titulo": "Episodio 12",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/12?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "013",
       "numero": 13,
-      "titulo": "Goku supera al Saiyan god",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/13?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/elOCxfoseAS2oK5WUo7JWBBn5dy.jpg?d=640x360&q=80"
+      "titulo": "Episodio 13",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/13?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "014",
       "numero": 14,
-      "titulo": "Este es todo el poder que tengo, un acuerdo entre dioses",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/14?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/hKZdJJqgW7Ori1JxllbbiWn06Iz.jpg?d=640x360&q=80"
+      "titulo": "Episodio 14",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/14?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "015",
       "numero": 15,
-      "titulo": "Valiente señor Satán, obra un milagro! ¡Un desafío del espacio exterior!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/15?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/aKvmBzCMpwei00NpsgzznpC12H5.jpg?d=640x360&q=80"
+      "titulo": "Episodio 15",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/15?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "016",
       "numero": 16,
-      "titulo": "¿Vegeta se convierte en estudiante?! ¡Conquista a Whis!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/16?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/tyI3h1rpfWMuouAkTeSTTXDEfzj.jpg?d=640x360&q=80"
+      "titulo": "Episodio 16",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/16?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "017",
       "numero": 17,
-      "titulo": "¡Pan ha nacido! ¿Y Goku se embarca en un viaje de entrenamiento?",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/17?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/cNKxcaYc3u0JSeAxBLL7yfe9yHC.jpg?d=640x360&q=80"
+      "titulo": "Episodio 17",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/17?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "018",
       "numero": 18,
-      "titulo": "¡Yo también estoy aquí! Comienza el entrenamiento en el mundo de Beerus",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/18?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/luevT7XUlVy77XZtEvkNqTizO7h.jpg?d=640x360&q=80"
+      "titulo": "Episodio 18",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/18?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "019",
       "numero": 19,
-      "titulo": "¡Desesperación renovada! ¡El regreso del malvado emperador, Freezer!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/19?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/9PsRRv0o9GvG5iVal6nCEPliLKU.jpg?d=640x360&q=80"
+      "titulo": "Episodio 19",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/19?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "020",
       "numero": 20,
-      "titulo": "Una advertencia de Jaco! Freezer y 1000 soldados se acercan.",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/20?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/hXYN9PF8kH52GLmYiXTOeO0lPmT.jpg?d=640x360&q=80"
+      "titulo": "Episodio 20",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/20?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "021",
       "numero": 21,
-      "titulo": "El comienzo de la venganza! ¡La malicia de las fuerzas de Freezer ataca a Gohan!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/21?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/wmZnPHze73TQmjccVXwkrf56B3B.jpg?d=640x360&q=80"
+      "titulo": "Episodio 21",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/21?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "022",
       "numero": 22,
-      "titulo": "Cambio! ¡Un regreso inesperado! ¡Su nombre es Ginyu",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/22?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/HVxCcF8R1foZpCBX0NZp8Lit7.jpg?d=640x360&q=80"
+      "titulo": "Episodio 22",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/22?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "023",
       "numero": 23,
-      "titulo": "Tierra! ¡Gohan! ¡Ambos contra las cuerdas! ¡Date prisa y ven aquí, Goku!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/23?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/kBfBPoeyI1TtS6DdmhdBkiMTCU5.jpg?d=640x360&q=80"
+      "titulo": "Episodio 23",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/23?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "024",
       "numero": 24,
-      "titulo": "Choque! Freezer contra Goku. ¡Este es el resultado de mi entrenamiento!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/24?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/jXHEpanuPhhbROwpDBJ1XTggLGi.jpg?d=640x360&q=80"
+      "titulo": "Episodio 24",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/24?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "025",
       "numero": 25,
-      "titulo": "Una batalla a toda máquina! El vengativo Golden Frieza",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/25?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/fsQQCwnR9uvrvX7btNfgkD49UeZ.jpg?d=640x360&q=80"
+      "titulo": "Episodio 25",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/25?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "026",
       "numero": 26,
-      "titulo": "Una oportunidad surge en el momento justo! ¡Lanza una contraofensiva, Goku!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/26?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/tagNMQQ8OcxthDA19Y7TsxARVrx.jpg?d=640x360&q=80"
+      "titulo": "Episodio 26",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/26?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "027",
       "numero": 27,
-      "titulo": "La Tierra explota?! ¡Un Kamehameha decisivo",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/27?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/oDP92xVoaiUJwP2KSzZgcrT6mAD.jpg?d=640x360&q=80"
+      "titulo": "Episodio 27",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/27?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "028",
       "numero": 28,
-      "titulo": "El destructor del sexto universo! ¡Su nombre es Champa",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/28?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/zMGzZJUnDK2ePJxKzSc7e1D2Qbg.jpg?d=640x360&q=80"
+      "titulo": "Episodio 28",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/28?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "029",
       "numero": 29,
-      "titulo": "Combates en marcha! El capitán es alguien más fuerte que Goku",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/29?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/jhuz1PyGYM8BVwbOoUT8sG6NSfF.jpg?d=640x360&q=80"
+      "titulo": "Episodio 29",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/29?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "030",
       "numero": 30,
-      "titulo": "Un ensayo general para la competición! ¿Quiénes son los dos últimos miembros",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/30?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/53lkGLr33Qr4P3pOQc6bVg7rr1j.jpg?d=640x360&q=80"
+      "titulo": "Episodio 30",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/30?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "031",
       "numero": 31,
-      "titulo": "Voy a ver al Maestro Zuno! ¡Averigua dónde están las Super Esferas del Dragón!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/31?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.tmdb.org/t/p/original/uhDmyKSrRkL9H73EACoDmHP02DH.jpg"
+      "titulo": "Episodio 31",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/31?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "032",
       "numero": 32,
-      "titulo": "Comienzan los partidos! ¡Todos nos vamos al \"Planeta sin nombre\"",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/32?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.moviefone.com/image-assets/62715/lSPgr3pQZNGgSo8MhLep3Mz03vA.jpg?d=640x360&q=80"
+      "titulo": "Episodio 32",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/32?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "033",
       "numero": 33,
-      "titulo": "Sorpresa, sexto universo! ¡Este es Goku Super Saiyajin!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/33?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image-cf.kddi-video.com/b82/b82171d79168e5ec0dab5a12874b0c16/fit-background-transparent/1776751602/1080x608.png"
+      "titulo": "Episodio 33",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/33?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "034",
       "numero": 34,
-      "titulo": "Piccolo contra Frost! ¡Apuesta todo con el cañón de rayos especiales",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/34?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image-cf.kddi-video.com/a4d/a4d058a72fc2cdf894ae0c97b830e7f8/fit-background-transparent/1776751602/1080x608.png"
+      "titulo": "Episodio 34",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/34?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "035",
       "numero": 35,
-      "titulo": "Convierte tu ira en fuerza! La batalla a toda máquina de Vegeta",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/35?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hirohobby/20160323/20160323175458.jpg"
+      "titulo": "Episodio 35",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/35?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "036",
       "numero": 36,
-      "titulo": "Una batalla inesperadamente cuesta arriba! ¡La gran explosión de furia de Vegeta",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/36?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://static.eldiario.es/clip/d2a9c9dd-540d-4da3-95ab-53db8232b849_16-9-aspect-ratio_default_0.jpg"
+      "titulo": "Episodio 36",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/36?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "037",
       "numero": 37,
-      "titulo": "No olvides tu orgullo saiyajin! Vegeta contra el saiyajin del sexto universo",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/37?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p37/thumb001.png?height=720&quality=75&version=1683628889&width=1280"
+      "titulo": "Episodio 37",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/37?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "038",
       "numero": 38,
-      "titulo": "El guerrero más poderoso del 6º Universo! ¡Enfréntate al asesino!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/38?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image-cf.kddi-video.com/d03/d035176a610520176dcd994f0bad6ebc/fit-background-transparent/1776751603/750x422.png"
+      "titulo": "Episodio 38",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/38?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "039",
       "numero": 39,
-      "titulo": "Un Counter-Strike con salto temporal mejorado? ¡Aquí llega el nuevo movimiento de Goku!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/39?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://cdn.iview.abc.net.au/thumbs/1920/zw/ZW1734A039S00_5c11cafc172ce.jpg"
+      "titulo": "Episodio 39",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/39?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "040",
       "numero": 40,
-      "titulo": "Por fin se ha tomado una decisión! ¿Ganará Beerus? ¿O será Champa",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/40?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.animationdigitalnetwork.com/license/dbsuper/tv/web/eps40_1920x1080.jpg"
+      "titulo": "Episodio 40",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/40?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "041",
       "numero": 41,
-      "titulo": "¡Sal, Dragón Divino! ¡Y concede mi deseo, chon magge!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/41?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2023/04/25/6902941626555.png"
+      "titulo": "Episodio 41",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/41?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "042",
       "numero": 42,
-      "titulo": "Una fiesta de victoria caótica! ¿¡El enfrentamiento final?! ¡Monaka contra Goku!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/42?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p42/thumb001.png?background=000000&fit=fill&height=432&quality=75&version=1683628889&width=768"
+      "titulo": "Episodio 42",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/42?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "043",
       "numero": 43,
-      "titulo": "La energía de Goku está fuera de control?! La lucha por cuidar de Pan",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/43?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image-cf.kddi-video.com/3b0/3b0743ccb910992785e9c8e7990c8fb6/fit-background-transparent/1776751602/1080x608.png"
+      "titulo": "Episodio 43",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/43?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "044",
       "numero": 44,
-      "titulo": "El sello del planeta Pot-au-feu: secretos del agua sobrehumana desatada!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/44?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://m.media-amazon.com/images/M/MV5BMDY2ZTc0MDItNmIyNi00NmRlLWJiMGYtZTIzYmUxZDM3N2UzXkEyXkFqcGc%40._V1_.jpg"
+      "titulo": "Episodio 44",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/44?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "045",
       "numero": 45,
-      "titulo": "Vegeta desaparece?! ¡La amenaza del Vegeta duplicado!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/45?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://s2.dmcdn.net/v/FuFjL1NLBWjh76YBZ/x1080"
+      "titulo": "Episodio 45",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/45?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "046",
       "numero": 46,
-      "titulo": "Goku contra el Vegeta duplicado! ¿Quién ganará",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/46?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image-cf.kddi-video.com/309/30948abb54d8b364715a5ecdee7a83a3/fit-background-transparent/1776751600/1080x608.png"
+      "titulo": "Episodio 46",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/46?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "047",
       "numero": 47,
-      "titulo": "SOS del futuro: ¡Aparece un nuevo y oscuro enemigo!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/47?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/5Mu9Eq5j6wTxxi9EqfeENA/1200x675.jpg"
+      "titulo": "Episodio 47",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/47?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "048",
       "numero": 48,
-      "titulo": "¡Esperanza! Despierta en el presente, Trunks",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/48?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://static.eldiario.es/clip/466bc661-af20-4a91-a8ff-eddbec008d60_16-9-aspect-ratio_default_0.png"
+      "titulo": "Episodio 48",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/48?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "049",
       "numero": 49,
-      "titulo": "Un mensaje del futuro: ¡La incursión de Goku Black!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/49?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.animationdigitalnetwork.com/license/dbsuper/tv/web/eps49_1920x1080.jpg"
+      "titulo": "Episodio 49",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/49?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "050",
       "numero": 50,
-      "titulo": "¡Goku contra Black! El camino hacia el futuro sellado.",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/50?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.tmdb.org/t/p/w780/5yBxCJMQskXOIvECBFW9johGKJM.jpg"
+      "titulo": "Episodio 50",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/50?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "051",
       "numero": 51,
-      "titulo": "Sentimientos que trascienden el tiempo: Trunks y Mai",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/51?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.tmdb.org/t/p/w780/d8tjM97xJV3nqOBwIygrCz0kNaO.jpg"
+      "titulo": "Episodio 51",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/51?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "052",
       "numero": 52,
-      "titulo": "¡La reunión entre el maestro y su discípulo! ¡Gohan y Trunks del futuro!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/52?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://m.media-amazon.com/images/M/MV5BMjdkNDIxNWUtNDQ1Mi00YzEyLWI2NTMtYzMzNDAyOTkwMTBhXkEyXkFqcGc%40._V1_.jpg"
+      "titulo": "Episodio 52",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/52?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "053",
       "numero": 53,
-      "titulo": "¡La identidad de Black ha sido descubierta! ¡Vayamos al mundo de los Supremos Kaio-sama del Universo 10!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/53?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.tmdb.org/t/p/w780/xog2DlytdzalayGtk3geQrkCFiv.jpg"
+      "titulo": "Episodio 53",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/53?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "054",
       "numero": 54,
-      "titulo": "¡Aquel que hereda el linaje saiyajin! ¡La decisión de Trunks!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/54?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.tmdb.org/t/p/w780/rKE0hHTQlyf08jkYBPLIpEkAyPG.jpg"
+      "titulo": "Episodio 54",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/54?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "055",
       "numero": 55,
-      "titulo": "Quiero ver a Son Goku, ¿sí? ¡La orden de Zen Oo Sama!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/55?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://i0.wp.com/recantododragao.com.br/wp-content/uploads/2016/08/Goku-Zeno-Sama-Bot%C3%A3o.jpg?resize=700%2C394"
+      "titulo": "Episodio 55",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/55?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "056",
       "numero": 56,
-      "titulo": "La revancha contra Black Goku. ¡Aparece el Super Saiyan Rosé!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/56?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.tmdb.org/t/p/w780/vPLvF8qzIbynsmQsHtpH0dcSqIc.jpg"
+      "titulo": "Episodio 56",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/56?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "057",
       "numero": 57,
-      "titulo": "¡El dios con un cuerpo inmortal! ¡Zamas desciende!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/57?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p57/thumb001.png?height=720&quality=75&version=1683628889&width=1280"
+      "titulo": "Episodio 57",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/57?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "058",
       "numero": 58,
-      "titulo": "¡Zamasu y Black: el misterio entre ambos se profundiza!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/58?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.tmdb.org/t/p/w780/uxevsbzxlNHqSphAUpMzVd4AlEu.jpg"
+      "titulo": "Episodio 58",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/58?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "059",
       "numero": 59,
-      "titulo": "¡Protege al Kaio-shin Gowasu! ¡Destruye a Zamasu!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/59?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.tmdb.org/t/p/w780/9mkQzc6PwpSX04hQpHdMpeenNN3.jpg"
+      "titulo": "Episodio 59",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/59?lang=es&audio=es-419&episodes=0&autonext=0"
     },
     {
       "id": "060",
       "numero": 60,
-      "titulo": "¡De vuelta al futuro! ¡Se revela la verdadera identidad de Goku Black!",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/60?lang=es&audio=es-419&episodes=0&autonext=0",
-      "thumbnail": "https://image.tmdb.org/t/p/w780/yx236XV4QLOY16egR8Z15wDEi8n.jpg"
+      "titulo": "Episodio 60",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/60?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "061",
+      "numero": 61,
+      "titulo": "Episodio 61",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/61?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "062",
+      "numero": 62,
+      "titulo": "Episodio 62",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/62?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "063",
+      "numero": 63,
+      "titulo": "Episodio 63",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/63?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "064",
+      "numero": 64,
+      "titulo": "Episodio 64",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/64?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "065",
+      "numero": 65,
+      "titulo": "Episodio 65",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/65?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "066",
+      "numero": 66,
+      "titulo": "Episodio 66",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/66?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "067",
+      "numero": 67,
+      "titulo": "Episodio 67",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/67?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "068",
+      "numero": 68,
+      "titulo": "Episodio 68",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/68?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "069",
+      "numero": 69,
+      "titulo": "Episodio 69",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/69?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "070",
+      "numero": 70,
+      "titulo": "Episodio 70",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/70?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "071",
+      "numero": 71,
+      "titulo": "Episodio 71",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/71?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "072",
+      "numero": 72,
+      "titulo": "Episodio 72",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/72?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "073",
+      "numero": 73,
+      "titulo": "Episodio 73",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/73?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "074",
+      "numero": 74,
+      "titulo": "Episodio 74",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/74?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "075",
+      "numero": 75,
+      "titulo": "Episodio 75",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/75?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "076",
+      "numero": 76,
+      "titulo": "Episodio 76",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/76?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "077",
+      "numero": 77,
+      "titulo": "Episodio 77",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/77?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "078",
+      "numero": 78,
+      "titulo": "Episodio 78",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/78?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "079",
+      "numero": 79,
+      "titulo": "Episodio 79",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/79?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "080",
+      "numero": 80,
+      "titulo": "Episodio 80",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/80?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "081",
+      "numero": 81,
+      "titulo": "Episodio 81",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/81?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "082",
+      "numero": 82,
+      "titulo": "Episodio 82",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/82?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "083",
+      "numero": 83,
+      "titulo": "Episodio 83",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/83?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "084",
+      "numero": 84,
+      "titulo": "Episodio 84",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/84?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "085",
+      "numero": 85,
+      "titulo": "Episodio 85",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/85?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "086",
+      "numero": 86,
+      "titulo": "Episodio 86",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/86?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "087",
+      "numero": 87,
+      "titulo": "Episodio 87",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/87?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "088",
+      "numero": 88,
+      "titulo": "Episodio 88",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/88?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "089",
+      "numero": 89,
+      "titulo": "Episodio 89",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/89?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "090",
+      "numero": 90,
+      "titulo": "Episodio 90",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/90?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "091",
+      "numero": 91,
+      "titulo": "Episodio 91",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/91?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "092",
+      "numero": 92,
+      "titulo": "Episodio 92",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/92?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "093",
+      "numero": 93,
+      "titulo": "Episodio 93",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/93?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "094",
+      "numero": 94,
+      "titulo": "Episodio 94",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/94?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "095",
+      "numero": 95,
+      "titulo": "Episodio 95",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/95?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "096",
+      "numero": 96,
+      "titulo": "Episodio 96",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/96?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "097",
+      "numero": 97,
+      "titulo": "Episodio 97",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/97?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "098",
+      "numero": 98,
+      "titulo": "Episodio 98",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/98?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "099",
+      "numero": 99,
+      "titulo": "Episodio 99",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/99?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "100",
+      "numero": 100,
+      "titulo": "Episodio 100",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/100?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "101",
+      "numero": 101,
+      "titulo": "Episodio 101",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/101?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "102",
+      "numero": 102,
+      "titulo": "Episodio 102",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/102?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "103",
+      "numero": 103,
+      "titulo": "Episodio 103",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/103?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "104",
+      "numero": 104,
+      "titulo": "Episodio 104",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/104?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "105",
+      "numero": 105,
+      "titulo": "Episodio 105",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/105?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "106",
+      "numero": 106,
+      "titulo": "Episodio 106",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/106?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "107",
+      "numero": 107,
+      "titulo": "Episodio 107",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/107?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "108",
+      "numero": 108,
+      "titulo": "Episodio 108",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/108?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "109",
+      "numero": 109,
+      "titulo": "Episodio 109",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/109?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "110",
+      "numero": 110,
+      "titulo": "Episodio 110",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/110?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "111",
+      "numero": 111,
+      "titulo": "Episodio 111",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/111?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "112",
+      "numero": 112,
+      "titulo": "Episodio 112",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/112?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "113",
+      "numero": 113,
+      "titulo": "Episodio 113",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/113?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "114",
+      "numero": 114,
+      "titulo": "Episodio 114",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/114?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "115",
+      "numero": 115,
+      "titulo": "Episodio 115",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/115?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "116",
+      "numero": 116,
+      "titulo": "Episodio 116",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/116?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "117",
+      "numero": 117,
+      "titulo": "Episodio 117",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/117?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "118",
+      "numero": 118,
+      "titulo": "Episodio 118",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/118?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "119",
+      "numero": 119,
+      "titulo": "Episodio 119",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/119?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "120",
+      "numero": 120,
+      "titulo": "Episodio 120",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/120?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "121",
+      "numero": 121,
+      "titulo": "Episodio 121",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/121?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "122",
+      "numero": 122,
+      "titulo": "Episodio 122",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/122?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "123",
+      "numero": 123,
+      "titulo": "Episodio 123",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/123?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "124",
+      "numero": 124,
+      "titulo": "Episodio 124",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/124?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "125",
+      "numero": 125,
+      "titulo": "Episodio 125",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/125?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "126",
+      "numero": 126,
+      "titulo": "Episodio 126",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/126?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "127",
+      "numero": 127,
+      "titulo": "Episodio 127",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/127?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "128",
+      "numero": 128,
+      "titulo": "Episodio 128",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/128?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "129",
+      "numero": 129,
+      "titulo": "Episodio 129",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/129?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "130",
+      "numero": 130,
+      "titulo": "Episodio 130",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/130?lang=es&audio=es-419&episodes=0&autonext=0"
+    },
+    {
+      "id": "131",
+      "numero": 131,
+      "titulo": "Episodio 131",
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/131?lang=es&audio=es-419&episodes=0&autonext=0"
     }
   ]
 }
