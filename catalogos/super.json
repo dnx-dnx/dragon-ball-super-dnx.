@@ -1,792 +1,923 @@
 {
-  "version": 4,
-  "instrucciones": "Catálogo dinámico de Dragon Ball Super: 131 episodios de la temporada 1. Se eliminaron los 60 registros anteriores y los enlaces externos anteriores. Cada episodio se reproduce directamente desde CineFlix (TMDB 62715), en orden 1–131. Los títulos descriptivos y miniaturas no se inventan: se muestran números de episodio hasta integrar metadatos oficiales.",
+  "version": 5,
+  "instrucciones": "Catálogo dinámico de Dragon Ball Super: 131 episodios de la temporada 1. Cada episodio conserva su enlace CineFlix y tiene una miniatura individual asociada al episodio, obtenida del catálogo de imágenes TMDB.",
   "capitulos": [
     {
       "id": "001",
       "numero": 1,
       "titulo": "Episodio 1",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/1?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/1?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b2PpT9iMfudI8Uy9imZ7chqLUtC.jpg"
     },
     {
       "id": "002",
       "numero": 2,
       "titulo": "Episodio 2",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/2?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/2?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AeWj0TT2tW5x4JhGSzAaMtmD8nX.jpg"
     },
     {
       "id": "003",
       "numero": 3,
       "titulo": "Episodio 3",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/3?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/3?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jYXIbmK3e4NhBuyKMvfZ4VFXCNn.jpg"
     },
     {
       "id": "004",
       "numero": 4,
       "titulo": "Episodio 4",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/4?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/4?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q1y5PUqHBj0Bjeb1rLzaZ7YdVCH.jpg"
     },
     {
       "id": "005",
       "numero": 5,
       "titulo": "Episodio 5",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/5?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/5?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a36BQHCn06HhBFtnq6bkb1SrhjY.jpg"
     },
     {
       "id": "006",
       "numero": 6,
       "titulo": "Episodio 6",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/6?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/6?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qDJjpxV6pPU1tJ10gZb9w6jSnvb.jpg"
     },
     {
       "id": "007",
       "numero": 7,
       "titulo": "Episodio 7",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/7?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/7?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4r6TXmLgt338fZ5WvLULYucT3vO.jpg"
     },
     {
       "id": "008",
       "numero": 8,
       "titulo": "Episodio 8",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/8?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/8?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2C3NBcMBn0bp856g8KsMYAOTKg0.jpg"
     },
     {
       "id": "009",
       "numero": 9,
       "titulo": "Episodio 9",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/9?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/9?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9HIZRTFpW9Fs956Mn2wF2If5bqp.jpg"
     },
     {
       "id": "010",
       "numero": 10,
       "titulo": "Episodio 10",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/10?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/10?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nuoO1xnkVmZIlH6Yr8rAdYltDLg.jpg"
     },
     {
       "id": "011",
       "numero": 11,
       "titulo": "Episodio 11",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/11?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/11?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2UetwZfBAWPT7XbHkfuZRv5yY7Y.jpg"
     },
     {
       "id": "012",
       "numero": 12,
       "titulo": "Episodio 12",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/12?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/12?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A4pSVaqwoHIQ2cblNDa5TFuORhT.jpg"
     },
     {
       "id": "013",
       "numero": 13,
       "titulo": "Episodio 13",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/13?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/13?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6YoDJBiaAMzVHoyyW9aXT9eSBq9.jpg"
     },
     {
       "id": "014",
       "numero": 14,
       "titulo": "Episodio 14",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/14?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/14?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8YasZKdkRWXJRKpLfd1jb0ddOYo.jpg"
     },
     {
       "id": "015",
       "numero": 15,
       "titulo": "Episodio 15",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/15?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/15?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/n0KE0CdjTUlsrQhSIGlJT0XGDe1.jpg"
     },
     {
       "id": "016",
       "numero": 16,
       "titulo": "Episodio 16",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/16?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/16?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lymUVXDv1jyiUFJwl838PN1Wn78.jpg"
     },
     {
       "id": "017",
       "numero": 17,
       "titulo": "Episodio 17",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/17?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/17?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sKYZ5BPfk2T2T7At9aL7uFtasx3.jpg"
     },
     {
       "id": "018",
       "numero": 18,
       "titulo": "Episodio 18",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/18?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/18?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/luevT7XUlVy77XZtEvkNqTizO7h.jpg"
     },
     {
       "id": "019",
       "numero": 19,
       "titulo": "Episodio 19",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/19?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/19?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yRznpPUBigC9zisQxrCm4pm1fgR.jpg"
     },
     {
       "id": "020",
       "numero": 20,
       "titulo": "Episodio 20",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/20?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/20?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1gWRlgbUmxFrsKGdUVjx29Gulzr.jpg"
     },
     {
       "id": "021",
       "numero": 21,
       "titulo": "Episodio 21",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/21?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/21?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dTUcquYETzmXHi0bymD5vqEHvcb.jpg"
     },
     {
       "id": "022",
       "numero": 22,
       "titulo": "Episodio 22",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/22?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/22?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xRHVOtF2XUy2HmPMZVfE3u8sQ3C.jpg"
     },
     {
       "id": "023",
       "numero": 23,
       "titulo": "Episodio 23",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/23?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/23?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bBtfEBFLLr0xRk6i9GmRCMkpg01.jpg"
     },
     {
       "id": "024",
       "numero": 24,
       "titulo": "Episodio 24",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/24?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/24?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xL749taAJgcZkjZn0j21zosxgmj.jpg"
     },
     {
       "id": "025",
       "numero": 25,
       "titulo": "Episodio 25",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/25?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/25?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q3mw4l2qCsWfqOCVa5HbpUa7bBX.jpg"
     },
     {
       "id": "026",
       "numero": 26,
       "titulo": "Episodio 26",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/26?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/26?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ildGLaXfUnzrsRk9UsYrGK22jgt.jpg"
     },
     {
       "id": "027",
       "numero": 27,
       "titulo": "Episodio 27",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/27?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/27?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fhgPlDmfYIxE5ImrKpDN45VkyAB.jpg"
     },
     {
       "id": "028",
       "numero": 28,
       "titulo": "Episodio 28",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/28?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/28?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/QtWcKP1lLKGx8B0NkPRcclEmdO.jpg"
     },
     {
       "id": "029",
       "numero": 29,
       "titulo": "Episodio 29",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/29?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/29?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/erU32Ev5jdeWXRnsaJjs1wr3Z4R.jpg"
     },
     {
       "id": "030",
       "numero": 30,
       "titulo": "Episodio 30",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/30?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/30?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1jCBgtINcQ6HgZ32pwV63tWIqlx.jpg"
     },
     {
       "id": "031",
       "numero": 31,
       "titulo": "Episodio 31",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/31?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/31?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/s21rIVbuU5SlPqS7PW8cl2eiMoU.jpg"
     },
     {
       "id": "032",
       "numero": 32,
       "titulo": "Episodio 32",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/32?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/32?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nzIO7wXJpTv92Zli0mr5PUON7EZ.jpg"
     },
     {
       "id": "033",
       "numero": 33,
       "titulo": "Episodio 33",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/33?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/33?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4SXr6RNjE51aQWavZK2yGD4frbT.jpg"
     },
     {
       "id": "034",
       "numero": 34,
       "titulo": "Episodio 34",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/34?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/34?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iHpArqViw4KQugeWgTHvUT9K7ZN.jpg"
     },
     {
       "id": "035",
       "numero": 35,
       "titulo": "Episodio 35",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/35?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/35?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p5TRe9n573EkFdn5xl8yokpZjLF.jpg"
     },
     {
       "id": "036",
       "numero": 36,
       "titulo": "Episodio 36",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/36?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/36?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nPNXn19PhqRUhCFEhWfSSl1HROq.jpg"
     },
     {
       "id": "037",
       "numero": 37,
       "titulo": "Episodio 37",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/37?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/37?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qBgTvYDru8sILqOBYxoUDS6y1Oh.jpg"
     },
     {
       "id": "038",
       "numero": 38,
       "titulo": "Episodio 38",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/38?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/38?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vsUBmJj44KCceBRhboRr2SF8p69.jpg"
     },
     {
       "id": "039",
       "numero": 39,
       "titulo": "Episodio 39",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/39?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/39?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dp6xELTOQ3IyNiAJI2bRiEzaGpK.jpg"
     },
     {
       "id": "040",
       "numero": 40,
       "titulo": "Episodio 40",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/40?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/40?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bQmaGgjyXXoMUSuPsvHxxDEOprO.jpg"
     },
     {
       "id": "041",
       "numero": 41,
       "titulo": "Episodio 41",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/41?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/41?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wP32oDOAvSDhgiqQZxbOZfcJ4vM.jpg"
     },
     {
       "id": "042",
       "numero": 42,
       "titulo": "Episodio 42",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/42?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/42?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iIHfksBva7ydvduEYcDaBXJePLu.jpg"
     },
     {
       "id": "043",
       "numero": 43,
       "titulo": "Episodio 43",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/43?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/43?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AolzwKsxt9QEWszPXOab8BRYJyh.jpg"
     },
     {
       "id": "044",
       "numero": 44,
       "titulo": "Episodio 44",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/44?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/44?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/75Ahh7xMemvr0gsXIRF8XS3vVNl.jpg"
     },
     {
       "id": "045",
       "numero": 45,
       "titulo": "Episodio 45",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/45?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/45?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iKg3Ox1yTsYBGqUswAZdPbuvpBH.jpg"
     },
     {
       "id": "046",
       "numero": 46,
       "titulo": "Episodio 46",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/46?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/46?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/pvyy619CFd9aqI2Z5HQYM7Qrv3B.jpg"
     },
     {
       "id": "047",
       "numero": 47,
       "titulo": "Episodio 47",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/47?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/47?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d7VzPvSckTRPsPLQCu1oBTAE8gA.jpg"
     },
     {
       "id": "048",
       "numero": 48,
       "titulo": "Episodio 48",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/48?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/48?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bOUb29yArpvLTqnFWHhZnD4w8E1.jpg"
     },
     {
       "id": "049",
       "numero": 49,
       "titulo": "Episodio 49",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/49?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/49?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xP5QfOwgbGuFe8gyfVvl56gG4EH.jpg"
     },
     {
       "id": "050",
       "numero": 50,
       "titulo": "Episodio 50",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/50?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/50?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5yBxCJMQskXOIvECBFW9johGKJM.jpg"
     },
     {
       "id": "051",
       "numero": 51,
       "titulo": "Episodio 51",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/51?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/51?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d8tjM97xJV3nqOBwIygrCz0kNaO.jpg"
     },
     {
       "id": "052",
       "numero": 52,
       "titulo": "Episodio 52",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/52?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/52?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/t98GLvaTSKmfwazbUt74ZFR06ZQ.jpg"
     },
     {
       "id": "053",
       "numero": 53,
       "titulo": "Episodio 53",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/53?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/53?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xog2DlytdzalayGtk3geQrkCFiv.jpg"
     },
     {
       "id": "054",
       "numero": 54,
       "titulo": "Episodio 54",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/54?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/54?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rKE0hHTQlyf08jkYBPLIpEkAyPG.jpg"
     },
     {
       "id": "055",
       "numero": 55,
       "titulo": "Episodio 55",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/55?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/55?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/raa1vPNEbgucfvgcvaVXwKbroX1.jpg"
     },
     {
       "id": "056",
       "numero": 56,
       "titulo": "Episodio 56",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/56?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/56?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vPLvF8qzIbynsmQsHtpH0dcSqIc.jpg"
     },
     {
       "id": "057",
       "numero": 57,
       "titulo": "Episodio 57",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/57?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/57?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tnYs9cvbPU0jqXfRtB9arxmNrjF.jpg"
     },
     {
       "id": "058",
       "numero": 58,
       "titulo": "Episodio 58",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/58?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/58?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uxevsbzxlNHqSphAUpMzVd4AlEu.jpg"
     },
     {
       "id": "059",
       "numero": 59,
       "titulo": "Episodio 59",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/59?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/59?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9mkQzc6PwpSX04hQpHdMpeenNN3.jpg"
     },
     {
       "id": "060",
       "numero": 60,
       "titulo": "Episodio 60",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/60?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/60?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yx236XV4QLOY16egR8Z15wDEi8n.jpg"
     },
     {
       "id": "061",
       "numero": 61,
       "titulo": "Episodio 61",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/61?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/61?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gDr2AbBODtl3wVR1rFVJ28UAffJ.jpg"
     },
     {
       "id": "062",
       "numero": 62,
       "titulo": "Episodio 62",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/62?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/62?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/neZK8iykolaKNilXNqAqL2YJGqb.jpg"
     },
     {
       "id": "063",
       "numero": 63,
       "titulo": "Episodio 63",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/63?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/63?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qvnoykYJwAB678e4CdWzKhBwU1G.jpg"
     },
     {
       "id": "064",
       "numero": 64,
       "titulo": "Episodio 64",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/64?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/64?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tXHQrZnAHZDHLXw38JEhk93tP2g.jpg"
     },
     {
       "id": "065",
       "numero": 65,
       "titulo": "Episodio 65",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/65?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/65?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rUAYPkqGrC1sHGUNpvRJDBsfEBG.jpg"
     },
     {
       "id": "066",
       "numero": 66,
       "titulo": "Episodio 66",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/66?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/66?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/22SphXjcoPZkmuRTGxrOA7xVUBi.jpg"
     },
     {
       "id": "067",
       "numero": 67,
       "titulo": "Episodio 67",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/67?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/67?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lgaIKY8GVnLh78dON7JvZHingDD.jpg"
     },
     {
       "id": "068",
       "numero": 68,
       "titulo": "Episodio 68",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/68?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/68?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/y5UltFLrC9dfmXJfJbQpMBsQHLy.jpg"
     },
     {
       "id": "069",
       "numero": 69,
       "titulo": "Episodio 69",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/69?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/69?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nBUHuYoTTCJLD9ENx3c95EPONp.jpg"
     },
     {
       "id": "070",
       "numero": 70,
       "titulo": "Episodio 70",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/70?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/70?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qW6Wi2sWt5sYSBHgg2g1R2fK3JD.jpg"
     },
     {
       "id": "071",
       "numero": 71,
       "titulo": "Episodio 71",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/71?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/71?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oxf6GDTULUZsPIvUUVBDeFmedri.jpg"
     },
     {
       "id": "072",
       "numero": 72,
       "titulo": "Episodio 72",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/72?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/72?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c3kHvJ60Z27LJGg8k8pUMGJ0nza.jpg"
     },
     {
       "id": "073",
       "numero": 73,
       "titulo": "Episodio 73",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/73?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/73?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2m3BhCb9P9tLX1sFq6vVxyw06NV.jpg"
     },
     {
       "id": "074",
       "numero": 74,
       "titulo": "Episodio 74",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/74?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/74?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4iZgFIVsynKvYEXezkaiMYeefr2.jpg"
     },
     {
       "id": "075",
       "numero": 75,
       "titulo": "Episodio 75",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/75?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/75?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/w4oubArnPinKefuUQiR6QX23oj8.jpg"
     },
     {
       "id": "076",
       "numero": 76,
       "titulo": "Episodio 76",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/76?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/76?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8zZpWHERQwtMqjaLSnoJSe2xmZi.jpg"
     },
     {
       "id": "077",
       "numero": 77,
       "titulo": "Episodio 77",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/77?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/77?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/bLtBtSDimnLwvcYuc15g9EeUsdQ.jpg"
     },
     {
       "id": "078",
       "numero": 78,
       "titulo": "Episodio 78",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/78?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/78?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aSjtLhvjf7Qzosx5OkcDj5kQ9HJ.jpg"
     },
     {
       "id": "079",
       "numero": 79,
       "titulo": "Episodio 79",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/79?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/79?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hQ6UGtEcitDEz8AzuYHzmd3orsi.jpg"
     },
     {
       "id": "080",
       "numero": 80,
       "titulo": "Episodio 80",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/80?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/80?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8Voa7blQw0W7rrkFKDtubMdx9Wb.jpg"
     },
     {
       "id": "081",
       "numero": 81,
       "titulo": "Episodio 81",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/81?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/81?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/95jnueEkYAwVLCHenk6AxrcJTrn.jpg"
     },
     {
       "id": "082",
       "numero": 82,
       "titulo": "Episodio 82",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/82?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/82?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xUex0xk2DioAAdsAtL8rsBGJODg.jpg"
     },
     {
       "id": "083",
       "numero": 83,
       "titulo": "Episodio 83",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/83?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/83?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/e7LM0Gdqno2MzhtU4m3UPNNYPpR.jpg"
     },
     {
       "id": "084",
       "numero": 84,
       "titulo": "Episodio 84",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/84?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/84?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1qM19PUJlyP681rjSf3DPtD6Emc.jpg"
     },
     {
       "id": "085",
       "numero": 85,
       "titulo": "Episodio 85",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/85?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/85?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yztApPsALRzqodtWqJzwNybNpCi.jpg"
     },
     {
       "id": "086",
       "numero": 86,
       "titulo": "Episodio 86",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/86?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/86?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9DQcbnckT24fGHSLtIXAyKsKyEG.jpg"
     },
     {
       "id": "087",
       "numero": 87,
       "titulo": "Episodio 87",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/87?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/87?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nSrB8oNMIHaZ9uNucQcXMHpojg5.jpg"
     },
     {
       "id": "088",
       "numero": 88,
       "titulo": "Episodio 88",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/88?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/88?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yTTV7a6EBP4L1ibql4Cn6aKKfBe.jpg"
     },
     {
       "id": "089",
       "numero": 89,
       "titulo": "Episodio 89",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/89?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/89?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8AAjlv6DcZlLFbxbUniQwsgSt61.jpg"
     },
     {
       "id": "090",
       "numero": 90,
       "titulo": "Episodio 90",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/90?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/90?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iu7Yfembpn6TJfVnzPA8HxJO12r.jpg"
     },
     {
       "id": "091",
       "numero": 91,
       "titulo": "Episodio 91",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/91?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/91?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/aSAEq3QlbvLDBQhkHFLwkU9VIZ3.jpg"
     },
     {
       "id": "092",
       "numero": 92,
       "titulo": "Episodio 92",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/92?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/92?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yoJKMv6eTjbZ9WnpWMhnUzBFbGS.jpg"
     },
     {
       "id": "093",
       "numero": 93,
       "titulo": "Episodio 93",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/93?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/93?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xYWWsaXVN8jEEccVeMzHn0i3TyM.jpg"
     },
     {
       "id": "094",
       "numero": 94,
       "titulo": "Episodio 94",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/94?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/94?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nRh79gPnXfBYOdzRRUszxlUceRo.jpg"
     },
     {
       "id": "095",
       "numero": 95,
       "titulo": "Episodio 95",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/95?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/95?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/biLfnwGbms7Ozf1LCW6sE1Kagv5.jpg"
     },
     {
       "id": "096",
       "numero": 96,
       "titulo": "Episodio 96",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/96?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/96?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4z0ApURtiphmywk6VADiWdvU9Ch.jpg"
     },
     {
       "id": "097",
       "numero": 97,
       "titulo": "Episodio 97",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/97?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/97?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sgFoCsxLFRdG2orftOO2BbTcKCf.jpg"
     },
     {
       "id": "098",
       "numero": 98,
       "titulo": "Episodio 98",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/98?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/98?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/usef9M06FVgBlLkKw6zbLD7kuWH.jpg"
     },
     {
       "id": "099",
       "numero": 99,
       "titulo": "Episodio 99",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/99?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/99?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tnRWX9ExDveoz7MUoGZn1C1L0IG.jpg"
     },
     {
       "id": "100",
       "numero": 100,
       "titulo": "Episodio 100",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/100?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/100?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zWUDb8eC0fNIfpW9IAgqrIbZHeM.jpg"
     },
     {
       "id": "101",
       "numero": 101,
       "titulo": "Episodio 101",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/101?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/101?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/k3itmzRMAHCYdhLCyvmhdqxP0il.jpg"
     },
     {
       "id": "102",
       "numero": 102,
       "titulo": "Episodio 102",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/102?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/102?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/zetTiNLFCNTvDFrDclFs3Fzlh4M.jpg"
     },
     {
       "id": "103",
       "numero": 103,
       "titulo": "Episodio 103",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/103?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/103?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cnPn8CSs6UNXiFW6prGVvI9cZnn.jpg"
     },
     {
       "id": "104",
       "numero": 104,
       "titulo": "Episodio 104",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/104?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/104?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5dN75SKm6pMI5qilKTDsl47i2E9.jpg"
     },
     {
       "id": "105",
       "numero": 105,
       "titulo": "Episodio 105",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/105?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/105?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3zsA9mRCF4CZuSrf02hyTy716Dk.jpg"
     },
     {
       "id": "106",
       "numero": 106,
       "titulo": "Episodio 106",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/106?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/106?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4h5PApARq7FM0xZ9YU998NSNKd7.jpg"
     },
     {
       "id": "107",
       "numero": 107,
       "titulo": "Episodio 107",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/107?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/107?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/5rW0KMhR1LIlLIJgVbF5ioXvyt3.jpg"
     },
     {
       "id": "108",
       "numero": 108,
       "titulo": "Episodio 108",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/108?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/108?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cFVtirkdIZNDLZ1i3TIThFMjhbL.jpg"
     },
     {
       "id": "109",
       "numero": 109,
       "titulo": "Episodio 109",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/109?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/109?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kr2oZYnhMj7GIwMZZjd64bAAcay.jpg"
     },
     {
       "id": "110",
       "numero": 110,
       "titulo": "Episodio 110",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/110?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/110?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/p6AE0hZpuWv7HJcHy8VAhzgou3N.jpg"
     },
     {
       "id": "111",
       "numero": 111,
       "titulo": "Episodio 111",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/111?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/111?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/yx9nuhJGBKlNz28U0lQ95wG3gtv.jpg"
     },
     {
       "id": "112",
       "numero": 112,
       "titulo": "Episodio 112",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/112?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/112?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cnMMPXjh05CxkLyLXLLFLcwhsDx.jpg"
     },
     {
       "id": "113",
       "numero": 113,
       "titulo": "Episodio 113",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/113?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/113?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9fp6UMh4xeDy7BZeWCf2zU3R3Nq.jpg"
     },
     {
       "id": "114",
       "numero": 114,
       "titulo": "Episodio 114",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/114?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/114?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cVveqR51bpuLvYy5g8jx8jvRE3T.jpg"
     },
     {
       "id": "115",
       "numero": 115,
       "titulo": "Episodio 115",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/115?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/115?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ouKu9xjVRAoIcBXSo3uQK7PtNaJ.jpg"
     },
     {
       "id": "116",
       "numero": 116,
       "titulo": "Episodio 116",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/116?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/116?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lzyZvRaVD9QCl0AVdrx14kJrj6w.jpg"
     },
     {
       "id": "117",
       "numero": 117,
       "titulo": "Episodio 117",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/117?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/117?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sLMb7nMpQ7ipgtXt9Zgm7zyCb96.jpg"
     },
     {
       "id": "118",
       "numero": 118,
       "titulo": "Episodio 118",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/118?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/118?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/chPvQ66wSQI8NDSfrSMm2xvsZxI.jpg"
     },
     {
       "id": "119",
       "numero": 119,
       "titulo": "Episodio 119",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/119?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/119?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/usp68zvgKqdf63pFpahgJpkLtgA.jpg"
     },
     {
       "id": "120",
       "numero": 120,
       "titulo": "Episodio 120",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/120?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/120?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g1prv6l59l2rvpZaGAeAR2uY63s.jpg"
     },
     {
       "id": "121",
       "numero": 121,
       "titulo": "Episodio 121",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/121?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/121?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wyc3iF3arzhBYPWzIG1riEunMGS.jpg"
     },
     {
       "id": "122",
       "numero": 122,
       "titulo": "Episodio 122",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/122?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/122?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/6Wu0kMb5iv05wq7TBiUTnclYQ2t.jpg"
     },
     {
       "id": "123",
       "numero": 123,
       "titulo": "Episodio 123",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/123?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/123?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/iFavGtDQfvEAcqAabZvcI45EJga.jpg"
     },
     {
       "id": "124",
       "numero": 124,
       "titulo": "Episodio 124",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/124?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/124?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/m3ia1tXZVa0pWBzphdHI0bBljeq.jpg"
     },
     {
       "id": "125",
       "numero": 125,
       "titulo": "Episodio 125",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/125?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/125?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oDozprtR37alSI7iSgoNKBgPXSq.jpg"
     },
     {
       "id": "126",
       "numero": 126,
       "titulo": "Episodio 126",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/126?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/126?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/lpvlKU3R63NOu4n3qf5RkdoA2N5.jpg"
     },
     {
       "id": "127",
       "numero": 127,
       "titulo": "Episodio 127",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/127?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/127?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1KdBdOoWc2vPRpSiklgHktFtJMp.jpg"
     },
     {
       "id": "128",
       "numero": 128,
       "titulo": "Episodio 128",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/128?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/128?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/h31kX3q0gguusHacmLgdEZESbsu.jpg"
     },
     {
       "id": "129",
       "numero": 129,
       "titulo": "Episodio 129",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/129?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/129?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3pKowZkQBolsVnWJ8qSGrIuwZ11.jpg"
     },
     {
       "id": "130",
       "numero": 130,
       "titulo": "Episodio 130",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/130?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/130?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uqq5mYfTFhnpHgWYYKj9dc9n9fp.jpg"
     },
     {
       "id": "131",
       "numero": 131,
       "titulo": "Episodio 131",
-      "embedUrl": "https://cineflix.click/embed/tv/62715/1/131?lang=es&audio=es-419&episodes=0&autonext=0"
+      "embedUrl": "https://cineflix.click/embed/tv/62715/1/131?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mtyMLDoFwnCURfGLZ3WMDk9Seur.jpg"
     }
   ]
 }
