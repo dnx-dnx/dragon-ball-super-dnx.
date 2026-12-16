@@ -47,7 +47,17 @@ function render(items, initial = false) {
     return;
   }
   empty.hidden = true;
-  items.forEach(ep => {
+
+  const orderedItems = [...items].sort((a, b) => {
+    if (seriesKey === 'dragonballz') {
+      return (Number(a.temporada) - Number(b.temporada))
+        || (Number(a.episodio) - Number(b.episodio))
+        || (Number(a.numero) - Number(b.numero));
+    }
+    return Number(a.numero ?? a.id) - Number(b.numero ?? b.id);
+  });
+
+  function createEpisodeCard(ep) {
     const link = document.createElement('a');
     link.className = 'episode-card';
     link.href = window.dnxSeriesUrl(seriesKey, ep.id);
@@ -76,10 +86,32 @@ function render(items, initial = false) {
     arrow.className = 'episode-arrow';
     arrow.textContent = '↗';
     link.append(imageWrap, number, details, arrow);
-    list.appendChild(link);
-  });
-}
+    return link;
+  }
 
+  if (seriesKey === 'dragonballz') {
+    const seasons = new Map();
+    orderedItems.forEach(ep => {
+      const season = Number(ep.temporada) || 1;
+      if (!seasons.has(season)) seasons.set(season, []);
+      seasons.get(season).push(ep);
+    });
+    seasons.forEach((episodes, season) => {
+      const section = document.createElement('section');
+      section.className = 'season-group';
+      const heading = document.createElement('h2');
+      heading.className = 'season-heading';
+      heading.textContent = 'TEMPORADA ' + season;
+      const grid = document.createElement('div');
+      grid.className = 'episode-grid';
+      episodes.forEach(ep => grid.appendChild(createEpisodeCard(ep)));
+      section.append(heading, grid);
+      list.appendChild(section);
+    });
+  } else {
+    orderedItems.forEach(ep => list.appendChild(createEpisodeCard(ep)));
+  }
+}
 search.addEventListener('input', () => {
   const query = search.value.trim();
   if (!query) return render(allEpisodes);
