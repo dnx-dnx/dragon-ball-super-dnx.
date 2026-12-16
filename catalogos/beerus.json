@@ -1,6 +1,78 @@
 {
-  "version": 1,
-  "serie": "Dragon Ball Beerus",
-  "instrucciones": "Catálogo independiente. Agrega aquí los capítulos confirmados de esta serie.",
-  "capitulos": []
+  "version": 2,
+  "serie": "Dragon Ball Super: Beerus",
+  "fuente": "https://cineflix.click/titulo/serie/312359/dragon-ball-super-beerus",
+  "instrucciones": "Catálogo independiente. Contiene episodios publicados con identificadores individuales y miniaturas individuales. Los episodios futuros se incorporarán como nuevos registros consecutivos cuando estén publicados; no se crean enlaces de reproducción antes de estar disponibles.",
+  "capitulos": [
+    {
+      "id": "001",
+      "numero": 1,
+      "titulo": "El Dios que destruye",
+      "embedUrl": "https://cineflix.click/embed/tv/312359/1/1?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/b2PpT9iMfudI8Uy9imZ7chqLUtC.jpg"
+    },
+    {
+      "id": "002",
+      "numero": 2,
+      "titulo": "El Dios de la Destrucción se dirige al planeta de los Kaio",
+      "embedUrl": "https://cineflix.click/embed/tv/312359/1/2?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/AeWj0TT2tW5x4JhGSzAaMtmD8nX.jpg"
+    },
+    {
+      "id": "003",
+      "numero": 3,
+      "titulo": "El Dios de la Destrucción se dirige a la Tierra",
+      "embedUrl": "https://cineflix.click/embed/tv/312359/1/3?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jYXIbmK3e4NhBuyKMvfZ4VFXCNn.jpg"
+    },
+    {
+      "id": "004",
+      "numero": 4,
+      "titulo": "El Dios de los Saiyans",
+      "embedUrl": "https://cineflix.click/embed/tv/312359/1/4?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/q1y5PUqHBj0Bjeb1rLzaZ7YdVCH.jpg"
+    },
+    {
+      "id": "005",
+      "numero": 5,
+      "titulo": "El Dios de la Destrucción y Son Goku",
+      "embedUrl": "https://cineflix.click/embed/tv/312359/1/5?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/a36BQHCn06HhBFtnq6bkb1SrhjY.jpg"
+    },
+    {
+      "id": "006",
+      "numero": 6,
+      "titulo": "La batalla de los dioses",
+      "embedUrl": "https://cineflix.click/embed/tv/312359/1/6?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/qDJjpxV6pPU1tJ10gZb9w6jSnvb.jpg"
+    },
+    {
+      "id": "007",
+      "numero": 7,
+      "titulo": "La resurrección de F",
+      "embedUrl": "https://cineflix.click/embed/tv/312359/1/7?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/4r6TXmLgt338fZ5WvLULYucT3vO.jpg"
+    },
+    {
+      "id": "008",
+      "numero": 8,
+      "titulo": "La venganza de F",
+      "embedUrl": "https://cineflix.click/embed/tv/312359/1/8?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2C3NBcMBn0bp856g8KsMYAOTKg0.jpg"
+    },
+    {
+      "id": "009",
+      "numero": 9,
+      "titulo": "La confrontación de F",
+      "embedUrl": "https://cineflix.click/embed/tv/312359/1/9?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9HIZRTFpW9Fs956Mn2wF2If5bqp.jpg"
+    },
+    {
+      "id": "010",
+      "numero": 10,
+      "titulo": "El dorado de F",
+      "embedUrl": "https://cineflix.click/embed/tv/312359/1/10?lang=es&audio=es-419&episodes=0&autonext=0",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nuoO1xnkVmZIlH6Yr8rAdYltDLg.jpg"
+    }
+  ]
 }
