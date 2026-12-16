@@ -66,3 +66,9 @@
 .coming-soon-mark { display: inline-block; padding: 8px 14px; border: 1px solid rgba(89, 224, 255, .55); border-radius: 999px; color: #66e6ff; letter-spacing: .16em; font-weight: 800; }
 .coming-soon-panel h2 { margin: 22px 0 10px; color: #f4f8ff; letter-spacing: .12em; }
 .coming-soon-panel p { color: #aab8cc; line-height: 1.7; margin: 0 auto 24px; max-width: 560px; }
+
+
+/* Catálogo Dragon Ball Z organizado por temporadas */
+.season-group{margin:26px 0 34px}
+.season-heading{margin:0 0 14px;padding:10px 13px;border-left:3px solid var(--cyan);background:linear-gradient(90deg,#102943,#0b1728 75%,transparent);color:#eaf7ff;font:800 clamp(17px,3vw,22px) Orbitron;letter-spacing:.08em}
+.season-group .episode-grid{margin:0}
