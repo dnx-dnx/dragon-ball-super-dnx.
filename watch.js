@@ -129,7 +129,7 @@
                    /^\/(?:16t|d)\/[A-Za-z0-9_-]+\/?$/.test(url.pathname)) {
           providerNote = 'Reproductor externo de PorygonSubs. La reproducción depende de que el servidor permita la inserción en otros sitios.';
         } else if (host === 'cineflix.click' &&
-                   /^\/embed\/tv\/(?:62715|312359)\/1\/\d+\/?$/.test(url.pathname)) {
+                   /^(?:\/embed\/tv\/(?:62715|312359)\/1\/\d+\/?|\/embed\/tv\/12971\/\d+\/\d+\/?)$/.test(url.pathname)) {
           providerNote = 'Reproductor de CineFlix · Dragon Ball. Audio preferido: español latino, si está disponible.';
         } else if ((host === 'www.youtube.com' || host === 'youtube.com') &&
                    /^\/embed\/[A-Za-z0-9_-]{11}\/?$/.test(url.pathname)) {
