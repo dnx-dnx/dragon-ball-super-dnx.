@@ -1,8 +1,54 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d1b"><meta name="description" content="Catálogo de capítulos DNX"><title>Catálogo | DNX</title><link rel="stylesheet" href="style.css"></head>
-<body data-series="dragonballz"><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">DNX</span><span>DRAGON BALL <b>UNIVERSE</b><small>LATINO BY DNX</small></span></a><nav><a href="index.html">Inicio</a><a class="active" href="dragon-ball-z.html">Dragon Ball Z</a></nav></header>
-<main class="catalog-wrap"><div class="section-heading"><p class="eyebrow">BIBLIOTECA DNX · DRAGON BALL Z</p><h1>dragon-ball-z.html</h1><p>Busca un capítulo por número o nombre.</p></div>
-<div class="searchbar"><span>⌕</span><input id="search" type="search" placeholder="Buscar capítulo..." aria-label="Buscar capítulo"><span id="count" class="count"></span></div>
-<div id="episodes" class="episode-grid" aria-live="polite"></div><p id="empty" class="empty" hidden>No hay capítulos que coincidan. Revisa la búsqueda.</p></main>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d1b">
+<meta name="description" content="Dragon Ball Z Latino by DNX. Explora sus 9 temporadas y reproduce los 291 episodios.">
+<title>Dragon Ball Z | Latino by DNX</title><link rel="stylesheet" href="style.css">
+<style>
+.dbz-page{width:min(1100px,calc(100% - 32px));margin:30px auto 70px}
+.dbz-hero{position:relative;overflow:hidden;padding:clamp(24px,5vw,48px);border:1px solid #35c9ff55;border-radius:16px;background:linear-gradient(110deg,rgba(5,11,23,.97),rgba(9,27,49,.84)),url('fondo-goku.jpg') center 30%/cover}
+.dbz-kicker{color:var(--cyan);font:700 11px Orbitron;letter-spacing:.22em}
+.dbz-hero h1{font:900 clamp(30px,6vw,56px)/1.05 Orbitron;margin:12px 0}
+.dbz-hero p{color:#bdcce0;font-size:18px;max-width:700px;margin:0;line-height:1.5}
+.dbz-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.dbz-meta span{border:1px solid #55e6ff44;background:#0a1b30b8;border-radius:30px;padding:7px 12px;color:#cdeaff;font:600 11px Orbitron}
+.dbz-panel{margin-top:18px;padding:clamp(15px,3vw,24px);border:1px solid #294969;border-radius:14px;background:rgba(11,20,36,.94);box-shadow:0 14px 40px #0006}
+.dbz-season-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.dbz-season-head h2,.dbz-episodes-head h2{font:700 15px Orbitron;margin:0;color:#eaf7ff}
+.dbz-select-wrap{position:relative;min-width:min(100%,230px)}
+.dbz-select{width:100%;appearance:none;border:1px solid #55e6ff88;border-radius:9px;padding:13px 42px 13px 14px;background:#101f35;color:#f3f7ff;font:700 15px Rajdhani;cursor:pointer}
+.dbz-select-wrap:after{content:'⌄';position:absolute;right:14px;top:7px;color:var(--cyan);font-size:22px;pointer-events:none}
+.dbz-current{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.dbz-current h2{font:800 clamp(16px,3vw,21px) Rajdhani;margin:0;color:white}
+.dbz-nav{display:flex;gap:8px}
+.dbz-nav button{border:1px solid #55e6ff55;border-radius:8px;padding:10px 14px;background:#14243b;color:#eaf7ff;font:700 14px Rajdhani;cursor:pointer}
+.dbz-nav button:disabled{opacity:.35;cursor:not-allowed}
+.dbz-video{position:relative;aspect-ratio:16/9;width:100%;margin-top:16px;background:#000;border:1px solid #315b80;border-radius:10px;overflow:hidden}
+.dbz-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.dbz-note{color:#91a8c6;font-size:13px;line-height:1.5;margin:10px 2px 0}
+.dbz-episodes-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.dbz-episodes-head span{color:#9eb3cb;font-size:13px}
+.dbz-episode-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.dbz-episode{min-width:0;text-align:left;padding:8px;border:1px solid #29415f;border-radius:9px;background:#101d31;color:#f3f7ff;cursor:pointer;transition:border-color .15s,background .15s}
+.dbz-episode:hover,.dbz-episode.active{border-color:var(--cyan);background:#12304b}
+.dbz-episode img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#081322}
+.dbz-episode strong{display:block;color:var(--cyan);font:800 13px Orbitron;margin:8px 2px 4px}
+.dbz-episode small{display:block;font:600 13px Rajdhani;color:#c7d4e5}
+.dbz-empty{color:#9eb3cb;padding:20px;text-align:center}
+@media(max-width:760px){.dbz-page{width:calc(100% - 24px);margin:18px auto 45px}.dbz-episode-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.dbz-episode{padding:6px}.dbz-episode strong{font-size:11px}.dbz-episode small{font-size:12px}.dbz-hero{padding:22px 18px}.dbz-hero p{font-size:16px}.dbz-panel{padding:13px}}
+@media(min-width:761px) and (max-width:1000px){.dbz-episode-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">DNX</span><span>DRAGON BALL <b>UNIVERSE</b><small>LATINO BY DNX</small></span></a><nav><a href="index.html">Inicio</a><a class="active" href="dragon-ball-z.html">Dragon Ball Z</a></nav></header>
+<main class="dbz-page">
+<section class="dbz-hero"><div class="dbz-kicker">DNX UNIVERSE · SERIE ANIME</div><h1>Dragon Ball Z</h1><p>Vuelve a vivir la aventura de Goku y sus amigos. Selecciona una temporada, elige un episodio y reprodúcelo directamente en esta página.</p><div class="dbz-meta"><span>9 TEMPORADAS</span><span>291 EPISODIOS</span><span>AUDIO LATINO</span></div></section>
+<section class="dbz-panel" aria-label="Reproductor Dragon Ball Z">
+<div class="dbz-season-head"><h2>SELECCIONAR TEMPORADA</h2><label class="dbz-select-wrap"><select id="seasonSelect" class="dbz-select" aria-label="Seleccionar temporada"></select></label></div>
+<div class="dbz-current"><h2 id="currentEpisode">T01 · E01 — Episodio 1</h2><div class="dbz-nav"><button id="previousEpisode" type="button">← Anterior</button><button id="nextEpisode" type="button">Siguiente →</button></div></div>
+<div class="dbz-video"><iframe id="dbzPlayer" title="Dragon Ball Z · Reproductor de episodios" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<p class="dbz-note" id="playerNote">Reproductor integrado de CineFlix. La disponibilidad depende del servicio de origen.</p>
+</section>
+<section class="dbz-panel"><div class="dbz-episodes-head"><h2 id="episodesHeading">EPISODIOS · TEMPORADA 1</h2><span id="episodeCount">39 episodios</span></div><div id="episodeGrid" class="dbz-episode-grid" aria-live="polite"><p class="dbz-empty">Cargando episodios…</p></div></section>
+</main>
 <footer>DNX UNIVERSE <span>·</span> <a href="index.html">Volver al inicio</a></footer>
-<script src="series-config.js"></script><script src="app.js"></script></body></html>
+<script src="dragon-ball-z.js"></script></body></html>
